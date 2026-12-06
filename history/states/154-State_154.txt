@@ -11,7 +11,9 @@ state={
 		owner = ARE
 		add_core_of = ARE
 		buildings = {
+		
 			infrastructure = 2
+			
 		}
 	}
 }

@@ -12,6 +12,9 @@ state={
 			infrastructure = 2
 		}
 	}
+	resources = {
+		coal = 41
+	}
 	provinces={
 		1074 4039 7160 7300 7368 
 	}

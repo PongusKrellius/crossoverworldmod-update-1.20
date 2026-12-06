@@ -13,7 +13,7 @@ focus_tree = {
 		icon = GFX_goal_generic_consumer_goods
 		x = 43
 		y = 0
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -35,7 +35,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = DUL_a_long_way_to_modernity
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -44,8 +44,9 @@ focus_tree = {
 			focus = DUL_a_long_way_to_modernity
 		}
 		completion_reward = { 
-			add_ideas = {
-				DUL_reforming_the_countryside
+		add_timed_idea = {
+				idea = DUL_reforming_the_countryside
+				days = 300
 			}
 		}		
 	}
@@ -56,7 +57,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_agricultural_reform
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -78,7 +79,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_agricultural_reform
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -99,7 +100,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_farmer_subsidies
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -124,7 +125,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_modern_farming_tools
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -145,7 +146,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_a_long_way_to_modernity
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -166,7 +167,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_draft_industrialization_plan
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		mutually_exclusive = { focus = DUL_prioritize_military_industry }
 		ai_will_do = { 
@@ -188,7 +189,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_prioritize_civilian_industry
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -209,7 +210,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_import_manufacturing_tools
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -243,7 +244,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_draft_industrialization_plan
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		mutually_exclusive = { focus = DUL_prioritize_civilian_industry }
 		ai_will_do = { 
@@ -265,7 +266,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_prioritize_military_industry
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -286,7 +287,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_study_armament_manufacturing
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -320,7 +321,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_draft_industrialization_plan
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -345,7 +346,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_infrastructure_modernization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -370,7 +371,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = DUL_a_long_way_to_modernity
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -379,8 +380,9 @@ focus_tree = {
 			focus = DUL_a_long_way_to_modernity
 		}
 		completion_reward = { 
-			add_ideas = {
-				DUL_reforming_the_economy
+				add_timed_idea = {
+				idea = DUL_reforming_the_economy
+				days = 300
 			}
 		}		
 	}
@@ -391,7 +393,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_secretary_of_economy
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -414,7 +416,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_secretary_of_economy
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -435,7 +437,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_attract_foreign_investment
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -459,7 +461,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_tax_breaks
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -480,7 +482,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_brick_roads
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -502,10 +504,8 @@ focus_tree = {
 			add_ideas = {
 				DUL_the_university_of_duloc
 			}
-			swap_ideas = {
-				remove_idea = middleage_tech
-				add_idea = pre-industrial_tech
-			}
+		custom_effect_tooltip = tech_advance
+		tech_advance = yes
 			hidden_effect = {
 				middleage_to_preindustrial = yes
 			}
@@ -523,7 +523,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_university_of_duloc
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -554,7 +554,7 @@ focus_tree = {
 		x = -6
 		y = 1
 		relative_position_id = DUL_further_modernization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -563,19 +563,19 @@ focus_tree = {
 			focus = DUL_further_modernization
 		}
 		completion_reward = { 
-			add_ideas = {
-				DUL_modernizing_the_countryside
+			add_timed_idea = {
+				idea = DUL_modernizing_the_countryside
+				days = 300
 			}
-		}		
-	}
-
+		}
+	}	
 	focus = { 
 		id = DUL_better_irrigation_system
 		icon = GFX_goal_generic_construct_civilian
 		x = -1
 		y = 1
 		relative_position_id = DUL_agricultural_modernization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -597,7 +597,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_agricultural_modernization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -619,7 +619,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = DUL_introduce_tractors
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -660,7 +660,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_mechanize_farming
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -708,7 +708,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = DUL_further_modernization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -717,8 +717,9 @@ focus_tree = {
 			focus = DUL_further_modernization
 		}
 		completion_reward = { 
-			add_ideas = {
-				DUL_second_indu_plan
+			add_timed_idea = {
+				idea = DUL_second_indu_plan
+				days = 300
 			}
 		}		
 	}
@@ -729,7 +730,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = DUL_second_industrialization_plan
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -754,7 +755,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_infrastructure_equalization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -807,7 +808,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_asphalt_roads
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -874,7 +875,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_infrastructure_equalization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -903,7 +904,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_railway_networks
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -943,7 +944,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_second_industrialization_plan
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -964,7 +965,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_factory_convertion
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -973,6 +974,11 @@ focus_tree = {
 			focus = DUL_factory_convertion
 		}
 		completion_reward = { 
+		custom_effect_tooltip = tech_advance
+		tech_advance = yes
+		hidden_effect = {
+				preindustrial_to_premodern = yes
+			}
 			add_ideas = {
 				DUL_massive_industrialization
 			}
@@ -985,7 +991,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_mass_industrialization
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1006,7 +1012,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_domestic_machinery
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1040,7 +1046,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_factory_convertion
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1075,7 +1081,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_the_gears_of_war
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1096,7 +1102,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_proper_weapons
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1146,7 +1152,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = DUL_second_industrialization_plan
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1169,7 +1175,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_royal_metalworks
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1190,7 +1196,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_royal_metalworks
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1218,7 +1224,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_western_aluminum
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1247,7 +1253,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_royal_metalworks
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1275,7 +1281,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_eastern_steel
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1304,7 +1310,7 @@ focus_tree = {
 		x = 0
 		y = 5
 		relative_position_id = DUL_second_industrialization_plan
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1350,7 +1356,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = DUL_industrialization_complete
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1366,10 +1372,6 @@ focus_tree = {
 				remove_idea = DUL_the_university_of_duloc
 				add_idea = DUL_the_university_of_duloc_1
 			}
-			remove_ideas = {
-				DUL_modernizing_the_countryside
-				DUL_second_indu_plan
-			}
 		}		
 	}
 	
@@ -1379,7 +1381,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_expand_the_university
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -1388,12 +1390,10 @@ focus_tree = {
 			focus = DUL_expand_the_university
 		}
 		completion_reward = { 
-			swap_ideas = {
-				remove_idea = pre-industrial_tech
-				add_idea = modern_tech_idea
-			}
+		custom_effect_tooltip = tech_advance
+		tech_advance = yes
 			hidden_effect = {
-				preindustrial_to_modern = yes
+				premodern_to_modern = yes
 			}
 		}		
 	}
@@ -1440,7 +1440,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_the_affairs_of_the_state
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			base = 10
@@ -1475,7 +1475,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = DUL_the_affairs_of_the_state
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
@@ -1494,7 +1494,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_keeping_order
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
@@ -1516,7 +1516,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_expand_the_guards
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
@@ -1535,7 +1535,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_strengthen_the_cult
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
@@ -1607,7 +1607,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = DUL_the_road_for_crown
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			base = 10
@@ -1642,7 +1642,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_deport_fairytale_creatures
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
@@ -1740,7 +1740,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = DUL_choosing_the_princess
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		mutually_exclusive = { focus = DUL_host_a_tournament focus = DUL_a_visit_to_the_south }
 		ai_will_do = { 
@@ -1934,7 +1934,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_proclaim_the_kingdom
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -2021,10 +2021,14 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = DUL_a_dream_of_empire
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			base = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		bypass = {
 			OR = {
@@ -2069,10 +2073,14 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_strike_at_far_far_away
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		prerequisite = {
 			focus = DUL_strike_at_far_far_away
@@ -2113,10 +2121,14 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_use_the_opportunity
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		bypass = {
 			WOR = {
@@ -2144,10 +2156,14 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_a_dream_of_empire
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		bypass = {
 			FRK = {
@@ -2176,10 +2192,14 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = DUL_a_dream_of_empire
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		bypass = {
 			OR = {
@@ -2209,10 +2229,14 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_referendum_in_fire_kingdom
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		bypass = {
 			ICK = {
@@ -2237,7 +2261,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_go_south
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -2298,7 +2322,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_colonize_teignmouth
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -2363,10 +2387,14 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_thrust_into_everrealm
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		bypass = {
 			SMU = {
@@ -2397,10 +2425,14 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_secure_smurf_lands
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
+			modifier = {
+				has_war = yes
+				add = -1
+			}
 		}
 		prerequisite = {
 			focus = DUL_secure_smurf_lands
@@ -2435,7 +2467,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_secure_smurf_lands
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -2495,7 +2527,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_invade_enchancia
-		cost = 7.25
+		cost = 5.75
 		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 1
@@ -2529,7 +2561,7 @@ focus_tree = {
 		icon = GFX_goal_generic_allies_build_infantry
 		x = 10
 		y = 0
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -2550,7 +2582,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = DUL_army_modernization
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -2573,7 +2605,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_army_modernization
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -2594,7 +2626,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_swords_to_rifles
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -2616,7 +2648,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_knights_to_cavalry
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -2639,7 +2671,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = DUL_army_modernization
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -2667,7 +2699,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_swords_to_rifles
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -2695,7 +2727,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_doctrine_effort
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2715,7 +2747,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_modern_army_training
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2743,14 +2775,14 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_catapults_to_cannons
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
 		completion_reward = {
 			add_tech_bonus = {
 				name = artillery_bonus
-				bonus = 0.05
+				bonus = 0.25
 				uses = 2
 				category = artillery
 			}
@@ -2773,7 +2805,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_horseback_training
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2796,7 +2828,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_military_academy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2824,7 +2856,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = DUL_army_modernization_2
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2852,7 +2884,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_motorization_program
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2880,7 +2912,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_infantry_mechanization
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2908,7 +2940,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_motorization_program
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2957,7 +2989,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_knights_of_tomorrow
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -2978,7 +3010,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_army_modernization_2
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3004,7 +3036,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_infantry_equipment_production
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3030,7 +3062,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_better_guns
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3059,7 +3091,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = DUL_army_modernization_2
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3085,7 +3117,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = DUL_army_modernization_2
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3110,7 +3142,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_quality_first
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3136,7 +3168,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_quality_first
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3162,7 +3194,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_new_training_methods
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3187,7 +3219,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_mixed_arms_combat
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3212,7 +3244,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_quantity_first
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3237,7 +3269,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_mass_conscription
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3262,7 +3294,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_build_more_training_camps
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3330,7 +3362,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_duloc_navy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3380,7 +3412,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_duloc_navy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3391,14 +3423,9 @@ focus_tree = {
 
 		completion_reward = {
 			add_doctrine_cost_reduction = {
-				name = sub_op_bonus
-				cost_reduction = 0.5
-				uses = 2
-				technology = convoy_interdiction_ti
-				technology = unrestricted_submarine_warfare
-				technology = wolfpacks
-				technology = advanced_submarine_warfare
-				technology = combined_operations_raiding
+			cost_reduction = 0.5
+			uses = 1
+			category = naval_doctrine
 			}
 		}
 	}
@@ -3417,7 +3444,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_smaller_and_many
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3449,7 +3476,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_generic_submarine_primacy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3481,7 +3508,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = DUL_generic_submarine_primacy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3515,7 +3542,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_duloc_navy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3526,10 +3553,9 @@ focus_tree = {
 
 		completion_reward = {
 			add_doctrine_cost_reduction = {
-				name = fleet_in_being_bonus
-				cost_reduction = 0.25
-				uses = 2
-				category = fleet_in_being_tree
+			cost_reduction = 0.25
+			uses = 2
+			category = naval_doctrine
 			}
 		}
 	}
@@ -3548,7 +3574,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_bigger_but_few
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3582,7 +3608,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_battleship_primacy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3617,7 +3643,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_battleship_primacy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3657,7 +3683,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_expand_the_ports
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3690,7 +3716,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = DUL_generic_submarine_primacy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3726,7 +3752,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_generic_submarine_primacy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3768,7 +3794,7 @@ focus_tree = {
 		x = -8
 		y = 1
 		relative_position_id = DUL_military_academy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3807,7 +3833,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = DUL_duloc_air_force
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3834,7 +3860,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_fighter_focus
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3862,7 +3888,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = DUL_duloc_air_force
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3889,7 +3915,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_generic_bomber_focus
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3916,7 +3942,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_generic_air_force_academy
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3944,7 +3970,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = DUL_aerial_warfare_tactics
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3973,7 +3999,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = DUL_aerial_warfare_tactics
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 
@@ -3996,7 +4022,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = DUL_duloc_air_force
-		cost = 7.25
+		cost = 5.75
 
 		available_if_capitulated = yes
 

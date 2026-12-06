@@ -50,7 +50,7 @@ focus_tree = {
 			factor = 5
 		} 
 		completion_reward = {
-			add_stability = 0.05
+			add_stability = 0.1
 			add_political_power = 50
 		} 
 	}
@@ -132,7 +132,7 @@ focus_tree = {
 			factor = 5
 		} 
 		completion_reward = {
-			add_stability = 0.02
+			add_stability = 0.05
 			add_manpower = 7500
 		} 
 	}
@@ -151,6 +151,12 @@ focus_tree = {
 			factor = 5
 		} 
 		completion_reward = {
+		if = {
+				limit = {
+					has_idea = TCWMod_black_monday_nondev
+				}
+				remove_ideas = TCWMod_black_monday_nondev
+			}
 			166 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {

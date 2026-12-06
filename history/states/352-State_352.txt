@@ -3,8 +3,8 @@ state={
 	name="STATE_352"
 	state_category = rural
 	resources = {
-		rubber = 3
-		oil = 4
+		tungsten = 21
+		chromium = 20
 	}
 	history = {
 		add_core_of = WEI

@@ -2,6 +2,9 @@ state={
 	id=180
 	name="STATE_180"
 	state_category = rural
+	resources = {
+		tungsten = 10
+	}
 	history = {
 		owner = ENC
 		add_core_of = ENC
@@ -14,5 +17,5 @@ state={
 	}
 	manpower=375820
 	buildings_max_level_factor=1.000
-	resources = { wood = 10 }
+	resources = { wood = 35 }
 }

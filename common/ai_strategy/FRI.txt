@@ -262,3 +262,42 @@ support_general_in_civil_war = {
 		value = 100
 	}
 }
+FRI_smarter_build = {
+allowed = {
+	original_tag = FRI
+	}
+enable = {
+	has_tech = interwar_antitank
+	has_tech = improved_infantry_weapons
+	OR = {
+	has_tech = basic_light_tank
+	has_tech = basic_light_tank_chassis
+	}
+}
+abort_when_not_enabled = yes
+ai_strategy = {
+    type = equipment_production_min_factories
+    id = armor
+    value = 3
+	}
+ai_strategy = {
+    type = equipment_production_min_factories
+    id = infantry
+    value = 8
+	}
+ai_strategy = {
+    type = equipment_production_min_factories
+    id = artillery
+    value = 4
+	}
+ai_strategy = {
+    type = role_ratio
+    id = infantry
+    value = 20
+	}
+ai_strategy = {
+    type = role_ratio
+    id = armor
+    value = 8
+	}
+}

@@ -14,4 +14,8 @@ state={
 			infrastructure = 2
 		}
 	}
+	resources = {
+		wood = 27
+		coal = 23
+	}
 }

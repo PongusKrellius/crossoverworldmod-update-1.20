@@ -14,7 +14,7 @@ guiTypes = {
 		show_animation_type = decelerated
 		hide_animation_type = accelerated
 		animation_time = 300
-		size = { width=550 height=100%% }
+		size = { width=605 height=100%% }
 
 		#hide_sound = menu_close_window
 		show_sound = menu_open_window
@@ -83,7 +83,7 @@ guiTypes = {
 			containerWindowType = {
 				name = "production_win_top"
 				position = { x = 0 y = 14 }
-				size = { width = 100% height = 80% }
+				size = { width = 120% height = 80% }
 				verticalScrollbar = "right_vertical_slider"
 
 				background = {
@@ -92,188 +92,40 @@ guiTypes = {
 				}
 
 				containerWindowType = {
-					name = "resources"
-					position = { x = 70 y = 16 }
-					size = { width = 100% height = 60 }
+					name = "resource_strip_container"
+					position = { x = 0 y = 16 }
+					size = { width = -20 height = 25 }
 
-					buttonType = {
-						name = "oil_icon"
-						position = { x=0 y=2 }
-						spriteType = "GFX_resources_strip"
-						frame = 1
-						#pdx_tooltip = "PRODUCTION_MATERIALS_OIL"
-					}
+					#iconType ={
+					#	name = "resources_bg"
+					#	quadTextureSprite = "GFX_trade_filter_bg"
+					#	position = { x= 0 y = 0 }
+					#	Orientation = "UPPER_LEFT"
+					#}
 
-					instantTextboxType = {
-						name = "oil_value"
-						position = { x = 31 y = 5 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_OIL"
-					}
-
-					buttonType = {
-						name = "rubber_icon"
-						position = { x=70 y=2 }
-						spriteType = "GFX_resources_strip"
-						frame = 3
-						#pdx_tooltip = "PRODUCTION_MATERIALS_RUBBER"
-					}
-
-					instantTextboxType = {
-						name = "rubber_value"
-						position = { x = 101 y = 5 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_RUBBER"
-					}
-
-					buttonType = {
-						name = "steel_icon"
-						position = { x=140 y=2 }
-						spriteType = "GFX_resources_strip"
-						frame = 5
-						#pdx_tooltip = "PRODUCTION_MATERIALS_STEEL"
-					}
-
-					instantTextboxType = {
-						name = "steel_value"
-						position = { x = 171 y = 5 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_STEEL"
-					}
-
-					buttonType = {
-						name = "aluminium_icon"
-						position = { x=210 y=2 }
-						spriteType = "GFX_resources_strip"
-						frame = 2
-						#pdx_tooltip = "PRODUCTION_MATERIALS_ALUMINIUM"
-					}
-
-					instantTextboxType = {
-						name = "aluminium_value"
-						position = { x = 241 y = 5 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_ALUMINIUM"
-					}
-
-					buttonType = {
-						name = "tungsten_icon"
-						position = { x=280 y=2 }
-						spriteType = "GFX_resources_strip"
-						frame = 4
-						#pdx_tooltip = "PRODUCTION_MATERIALS_TUNGSTEN"
-					}
-
-					instantTextboxType = {
-						name = "tungsten_value"
-						position = { x = 309 y = 5 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_TUNGSTEN"
-					}
-
-					buttonType = {
-						name = "chromium_icon"
-						position = { x=350 y=2 }
-						spriteType = "GFX_resources_strip"
-						frame = 6
-						#pdx_tooltip = "PRODUCTION_MATERIALS_CHROMIUM"
-					}
-
-					instantTextboxType = {
-						name = "chromium_value"
-						position = { x = 381 y = 5 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_CHROMIUM"
-					}
-
-					buttonType = {
-						name = "kyber_icon"
-						position = { x=140 y=34 }
-						spriteType = "GFX_resources_strip"
-						frame = 7
-						#pdx_tooltip = "PRODUCTION_MATERIALS_KYBER"
-					}
-
-					instantTextboxType = {
-						name = "kyber_value"
-						position = { x = 171 y = 37 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_KYBER"
-					}
-
-					buttonType = {
-						name = "wood_icon"
-						position = { x=210 y=33 }
-						spriteType = "GFX_resources_strip"
-						frame = 8
-						#pdx_tooltip = "PRODUCTION_MATERIALS_WOOD"
-					}
-
-					instantTextboxType = {
-						name = "wood_value"
-						position = { x=241 y = 37 }
-						textureFile = ""
-						font = "hoi_18mbs"
-						borderSize = {x = 0 y = 0}
-						text = "999"
-						maxWidth = 50
-						maxHeight = 20
-						format = left
-						#pdx_tooltip = "PRODUCTION_MATERIALS_WOOD"
+					gridBoxType = {
+						orientation = "CENTER_UP"
+						name = "resources_grid"
+						position = { x = -300 y = 1 }
+						size = { width = 100% height = 100% }
+						slotsize = { width = 60 height = 31 }
+						max_slots = { x = 9 y = 1 }
+						add_horizontal = no
+						format = "UPPER_LEFT"
 					}
 				}
+
+			
 				#################################
 				iconType = {
 					name = "docyards_output_icon"
-					position = { x=22 y=86 }
+					position = { x=22 y=58 }
 					spriteType = "GFX_naval_factory_non_trasnparent_icon"
 				}
 
 				instantTextboxType = {
 					name = "docyards_output_value"
-					position = { x = 50 y = 86 }
+					position = { x = 50 y = 58 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -285,13 +137,13 @@ guiTypes = {
 				#################################
 				iconType = {
 					name = "production_output_icon"
-					position = { x=108 y=81 }
+					position = { x=108 y=53 }
 					spriteType = "GFX_production_output_icon"
 				}
 
 				instantTextboxType = {
 					name = "production_output_value"
-					position = { x = 137 y = 86 }
+					position = { x = 137 y = 58 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -303,13 +155,13 @@ guiTypes = {
 				#################################
 				iconType = {
 					name = "efficiency_cap_icon"
-					position = { x=199 y=85 }
+					position = { x=199 y=57 }
 					spriteType = "GFX_efficiency_cap_icon"
 				}
 
 				instantTextboxType = {
 					name = "efficiency_cap_value"
-					position = { x = 227 y = 86 }
+					position = { x = 227 y = 58 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -317,17 +169,17 @@ guiTypes = {
 					maxWidth = 50
 					maxHeight = 20
 					format = left
-				}				
+				}
 				#################################
 				iconType = {
 					name = "production_efficiency_loss_icon"
-					position = { x=281 y=85 }
+					position = { x=281 y=57 }
 					spriteType = "GFX_production_efficiency_loss_icon"
 				}
 
 				instantTextboxType = {
 					name = "production_efficiency_loss_value"
-					position = { x = 309 y = 86 }
+					position = { x = 309 y = 58 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -335,17 +187,17 @@ guiTypes = {
 					maxWidth = 50
 					maxHeight = 20
 					format = left
-				}			
+				}
 				#################################
 				iconType = {
 					name = "factory_bombing_defence_icon"
-					position = { x=446 y=81 }
+					position = { x=446 y=53 }
 					spriteType = "GFX_factory_bombing_defence_icon"
 				}
 
 				instantTextboxType = {
 					name = "factory_bombing_defence_value"
-					position = { x = 475 y = 86 }
+					position = { x = 475 y = 58 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -357,13 +209,13 @@ guiTypes = {
 				#################################
 				iconType = {
 					name = "efficiency_growth_icon"
-					position = { x=366 y=86 }
+					position = { x=366 y=58 }
 					spriteType = "GFX_efficiency_icon"
 				}
 
 				instantTextboxType = {
 					name = "efficiency_growth_value"
-					position = { x = 396 y = 86 }
+					position = { x = 396 y = 58 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -371,26 +223,26 @@ guiTypes = {
 					maxWidth = 50
 					maxHeight = 20
 					format = left
-				}				
+				}
 				#################################
 				buttonType = {
 					name = "infantry_button"
-					position = { x=25 y=150 }
+					position = { x=25 y=122 }
 					quadTextureSprite ="GFX_add_prod_inf_art_line"
 					#pdx_tooltip = "PRODUCTION_INFANTRY_BUTTON"
 					clicksound = click_checkbox
-				}	
+				}
 
 				iconType = {
 					name = "infantry_button_glow"
-					position = { x = 28 y = 151 }
+					position = { x = 28 y = 123 }
 					spriteType = "GFX_prod_new_equipment_glow"
 					alwaystransparent = yes
 				}
-				
+
 				buttonType = {
 					name = "tank_button"
-					position = { x=105 y=150 }
+					position = { x=105 y=122 }
 					quadTextureSprite ="GFX_add_prod_armour_line"
 					#pdx_tooltip = "PRODUCTION_VEHICLES_BUTTON"
 					clicksound = click_checkbox
@@ -398,44 +250,44 @@ guiTypes = {
 
 				iconType = {
 					name = "tank_button_glow"
-					position = { x = 108 y = 151 }
+					position = { x = 108 y = 123 }
 					spriteType = "GFX_prod_new_equipment_glow"
 					alwaystransparent = yes
 				}
-				
+
 				buttonType = {
 					name = "aircraft_button"
-					position = { x=185 y=150 }
+					position = { x=185 y=122 }
 					quadTextureSprite ="GFX_add_prod_aircraft_line"
 					#pdx_tooltip = "PRODUCTION_AIRCRAFT_BUTTON"
 					clicksound = click_checkbox
 				}
-				
+
 				iconType = {
 					name = "aircraft_button_glow"
-					position = { x = 188 y = 151 }
+					position = { x = 188 y = 123 }
 					spriteType = "GFX_prod_new_equipment_glow"
 					alwaystransparent = yes
 				}
-				
+
 				buttonType = {
 					name = "naval_button"
-					position = { x=350 y=150 }
+					position = { x=350 y=122 }
 					spriteType ="GFX_add_prod_naval_line"
 					#pdx_tooltip = "PRODUCTION_SHIPS_BUTTON"
 					clicksound = click_checkbox
 				}
-				
+
 				iconType = {
 					name = "naval_button_glow"
-					position = { x = 353 y = 151 }
+					position = { x = 353 y = 123 }
 					spriteType = "GFX_prod_new_equipment_glow"
 					alwaystransparent = yes
-				}	
+				}
 
 				buttonType = {
 					name = "naval_repair_button"
-					position = { x=430 y=150 }
+					position = { x=430 y=122 }
 					spriteType ="GFX_toggle_naval_repair_window"
 					clicksound = click_checkbox
 					frame = 1
@@ -450,28 +302,28 @@ guiTypes = {
 
 				iconType = {
 					name = "tutorial_glow"
-					position = { x = 20 y = 148 }
+					position = { x = 21 y = 120 }
 					spriteType = "GFX_production_lines_icon_glow"
 					hide = yes
 				}
-				
+
 				iconType = {
 					name = "tutorial_glow_2"
-					position = { x = 352 y = 148 }
+					position = { x = 349 y = 120 }
 					spriteType = "GFX_production_navy_icon_glow"
 					hide = yes
-				}				
+				}
 
 				iconType = {
 					name = "military_factory_icon"
-					position = { x = 25 y = 118 }
+					position = { x = 25 y = 90 }
 					spriteType = "GFX_military_factory_icon"
-					pdx_tooltip = "arms_factory_desc"					
+					pdx_tooltip = "arms_factory_desc"
 				}
-				
+
 				instantTextboxType = {
 					name = "operational_factories"
-					position = { x = 55 y = 121 }
+					position = { x = 55 y = 93 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -482,10 +334,10 @@ guiTypes = {
 					fixedsize = yes
 					pdx_tooltip = "arms_factory_desc"
 				}
-				
+
 				instantTextboxType = {
 					name = "operational_factories_value"
-					position = { x = 188 y = 121 }
+					position = { x = 188 y = 93 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -497,14 +349,14 @@ guiTypes = {
 
 				iconType = {
 					name = "naval_factory_icon"
-					position = { x = 283 y = 120 }
+					position = { x = 283 y = 92 }
 					spriteType = "GFX_dockyard_icon"
-					pdx_tooltip = "arms_factory_desc"					
+					pdx_tooltip = "arms_factory_desc"
 				}
-				
+
 				instantTextboxType = {
 					name = "operational_naval_factories"
-					position = { x = 315 y = 121 }
+					position = { x = 315 y = 93 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -515,10 +367,10 @@ guiTypes = {
 					fixedsize = yes
 					pdx_tooltip = "dockyard_desc"
 				}
-				
+
 				instantTextboxType = {
 					name = "operational_naval_factories_value"
-					position = { x = 390 y = 121 }
+					position = { x = 390 y = 93 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -528,17 +380,17 @@ guiTypes = {
 					format = center
 					pdx_tooltip = "PRODUCTION_WORKING_FACTORIES"
 				}
-				
+
 				iconType = {
 					name = "naval_factory_repair_icon"
-					position = { x = 455 y = 120 }
+					position = { x = 455 y = 92 }
 					spriteType = "GFX_dockyard_icon_with_wrench"
-					pdx_tooltip = "arms_factory_desc"					
+					pdx_tooltip = "arms_factory_desc"
 				}
-				
+
 				instantTextboxType = {
 					name = "operational_naval_factories_repair_value"
-					position = { x = 463 y = 121 }
+					position = { x = 463 y = 93 }
 					textureFile = ""
 					font = "hoi_18mbs"
 					borderSize = {x = 0 y = 0}
@@ -548,35 +400,35 @@ guiTypes = {
 					format = center
 					pdx_tooltip = "PRODUCTION_WORKING_DOCKYARDS_FOR_REPAIRS"
 				}
-				
+
 				checkBoxType = {
 					name = "show_equipment"
-					position = { x = 13 y = 207 }
+					position = { x = 13 y = 179 }
 					quadTextureSprite = "GFX_inf_art_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_equipment"
-					position = { x = 51 y = 218 }
+					position = { x = 51 y = 190 }
 					font = "hoi_18mbs"
 					text = "110"
 					maxWidth = 40
 					maxHeight = 20
 					format = right
-					pdx_tooltip = PRODUCTION_FILTER_ARMS_FACTORIES					
+					pdx_tooltip = PRODUCTION_FILTER_ARMS_FACTORIES
 				}
-				
+
 				checkBoxType = {
 					name = "show_armor"
-					position = { x = 98 y = 207 }
+					position = { x = 98 y = 179 }
 					quadTextureSprite = "GFX_armour_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_armor"
-					position = { x = 137 y = 218 }
+					position = { x = 137 y = 190 }
 					font = "hoi_18mbs"
 					text = "110"
 					maxWidth = 40
@@ -584,17 +436,17 @@ guiTypes = {
 					format = right
 					pdx_tooltip = PRODUCTION_FILTER_ARMS_FACTORIES
 				}
-				
+
 				checkBoxType = {
 					name = "show_air"
-					position = { x = 183 y = 207 }
+					position = { x = 183 y = 179 }
 					quadTextureSprite = "GFX_air_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_air"
-					position = { x = 221 y = 218 }
+					position = { x = 221 y = 190 }
 					font = "hoi_18mbs"
 					text = "110"
 					maxWidth = 40
@@ -602,17 +454,17 @@ guiTypes = {
 					format = right
 					pdx_tooltip = PRODUCTION_FILTER_ARMS_FACTORIES
 				}
-				
+
 				checkBoxType = {
 					name = "show_capital_ships"
-					position = { x = 268 y = 207 }
+					position = { x = 268 y = 179 }
 					quadTextureSprite = "GFX_capital_ships_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_capital_ships"
-					position = { x = 306 y = 218 }
+					position = { x = 306 y = 190 }
 					font = "hoi_18mbs"
 					text = "110"
 					maxWidth = 40
@@ -620,17 +472,17 @@ guiTypes = {
 					format = right
 					pdx_tooltip = PRODUCTION_FILTER_DOCKYARDS
 				}
-				
+
 				checkBoxType = {
 					name = "show_screen_ships"
-					position = { x = 353 y = 207 }
+					position = { x = 353 y = 179 }
 					quadTextureSprite = "GFX_screen_ships_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_screen_ships"
-					position = { x = 391 y = 218 }
+					position = { x = 391 y = 190 }
 					font = "hoi_18mbs"
 					text = "110"
 					maxWidth = 40
@@ -638,17 +490,17 @@ guiTypes = {
 					format = right
 					pdx_tooltip = PRODUCTION_FILTER_DOCKYARDS
 				}
-				
+
 				checkBoxType = {
 					name = "show_other_ships"
-					position = { x = 439 y = 207 }
+					position = { x = 439 y = 179 }
 					quadTextureSprite = "GFX_other_ships_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_other_ships"
-					position = { x = 476 y = 218 }
+					position = { x = 476 y = 190 }
 					font = "hoi_18mbs"
 					text = "110"
 					maxWidth = 40
@@ -665,14 +517,14 @@ guiTypes = {
 				#	quadTextureSprite ="GFX_expand_all_checkbox_vertical"
 				#	clicksound = click_checkbox
 				#}
-				
+
 				checkBoxType = {
 					name = "show_resources"
-					position = { x = 98 y = 239 }
+					position = { x = 98 y = 211 }
 					quadTextureSprite = "GFX_resources_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_resources"
 					position = { x = 152 y = 218 }
@@ -683,14 +535,14 @@ guiTypes = {
 					format = center
 					#pdx_tooltip = PRODUCTION_FILTER_ARMS_FACTORIES
 				}
-				
+
 				checkBoxType = {
 					name = "show_outdated"
-					position = { x = 183 y = 239 }
+					position = { x = 183 y = 211 }
 					quadTextureSprite = "GFX_outdated_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_outdated"
 					position = { x = 236 y = 218 }
@@ -704,11 +556,11 @@ guiTypes = {
 
 				checkBoxType = {
 					name = "show_stockpiling"
-					position = { x = 268 y = 239 }
+					position = { x = 268 y = 211 }
 					quadTextureSprite = "GFX_stockpiling_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_stockpiling"
 					position = { x = 322 y = 218 }
@@ -719,14 +571,14 @@ guiTypes = {
 					format = center
 					#pdx_tooltip = PRODUCTION_FILTER_ARMS_FACTORIES
 				}
-				
+
 				checkBoxType = {
 					name = "show_reinforcing"
-					position = { x = 353 y = 239 }
+					position = { x = 353 y = 211 }
 					quadTextureSprite = "GFX_reinforcing_checkbox"
 					clicksound = click_checkbox
 				}
-				
+
 				instantTextboxType = {
 					name = "factories_used_reinforcing"
 					position = { x = 408 y = 218 }
@@ -737,10 +589,10 @@ guiTypes = {
 					format = center
 					#pdx_tooltip = PRODUCTION_FILTER_DOCKYARDS
 				}
-				
+
 				checkBoxType = {
 					name = "show_upgrading"
-					position = { x = 440 y = 239 }
+					position = { x = 440 y = 211 }
 					quadTextureSprite = "GFX_upgrading_checkbox"
 					clicksound = click_checkbox
 				}
@@ -825,7 +677,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "navy_repair_window"
 		position = { x=-356 y=78}
-		show_position = { x=542 y =78 }
+		show_position = { x=600 y =78 }
 		show_animation_type = decelerated
 		hide_animation_type = accelerated
 		animation_time = 300
@@ -1170,7 +1022,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "production_equipment_window_military"
 		position = { x=-356 y=78}
-		show_position = { x=539 y =78 }
+		show_position = { x=600 y =78 }
 		show_animation_type = decelerated
 		hide_animation_type = accelerated
 		animation_time = 300
@@ -1221,16 +1073,16 @@ guiTypes = {
 			iconType = {
 				name ="MIO_icon"
 				spriteType = "GFX_industrial_manufacturer_icon"
-				position = { x= 7 y = 7 }
+				position = { x= 8 y = 8 }
 				Orientation = "UPPER_LEFT"
 			}
 		
 			instantTextBoxType = {
 				name ="available_MIOs"
-				position = { x= 35 y = 8 }
+				position = { x= 30 y = 8 }
 				font = "hoi_18mbs"
 				text = "999"
-				format = left
+				format = center
 				maxWidth = 30
 				maxHeight = 24
 				fixedsize = yes
@@ -1268,8 +1120,8 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "resources"
-			position = { x = 10 y = 50 }
-			size = { width = 100% height = 100% }
+			position = { x = 18 y = 50 }
+			size = { width = 462 height = 35 }
 
 			background = {
 				name = "Background"
@@ -1287,7 +1139,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "oil_checkbox"
-				position = { x = 22 y = 1 }
+				position = { x = 28 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1295,7 +1147,7 @@ guiTypes = {
 
 			iconType = {
 				name = "rubber_icon"
-				position = { x=58 y=2 }
+				position = { x=66 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 3
 				#pdx_tooltip = "PRODUCTION_MATERIALS_RUBBER"
@@ -1303,7 +1155,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "rubber_checkbox"
-				position = { x = 80 y = 1 }
+				position = { x = 94 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1311,7 +1163,7 @@ guiTypes = {
 
 			iconType = {
 				name = "steel_icon"
-				position = { x=113 y=2 }
+				position = { x=132 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 5
 				#pdx_tooltip = "PRODUCTION_MATERIALS_STEEL"
@@ -1319,7 +1171,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "steel_checkbox"
-				position = { x = 138 y = 1 }
+				position = { x = 160 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1327,7 +1179,7 @@ guiTypes = {
 
 			iconType = {
 				name = "aluminium_icon"
-				position = { x=173 y=1 }
+				position = { x=198 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 2
 				#pdx_tooltip = "PRODUCTION_MATERIALS_ALUMINIUM"
@@ -1335,7 +1187,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "aluminium_checkbox"
-				position = { x = 195 y = 1 }
+				position = { x = 226 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1343,7 +1195,7 @@ guiTypes = {
 
 			iconType = {
 				name = "tungsten_icon"
-				position = { x=229 y=2 }
+				position = { x=264 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 4
 				#pdx_tooltip = "PRODUCTION_MATERIALS_TUNGSTEN"
@@ -1351,7 +1203,7 @@ guiTypes = {
 
 			buttonType = {
 				name = "tungsten_checkbox"
-				position = { x = 253 y = 1 }
+				position = { x = 292 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
@@ -1359,7 +1211,7 @@ guiTypes = {
 
 			iconType = {
 				name = "chromium_icon"
-				position = { x=287 y=2 }
+				position = { x=330 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 6
 				#pdx_tooltip = "PRODUCTION_MATERIALS_CHROMIUM"
@@ -1367,43 +1219,59 @@ guiTypes = {
 
 			buttonType = {
 				name = "chromium_checkbox"
-				position = { x = 311 y = 1 }
+				position = { x = 358 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
 
+			iconType = {
+				name = "coal_icon"
+				position = { x=396 y=2 }
+				spriteType = "GFX_resources_strip"
+				frame = 9
+				#pdx_tooltip = "PRODUCTION_MATERIALS_COAL"
+			}
+
 			buttonType = {
+				name = "coal_checkbox"
+				position = { x = 424 y = 1 }
+				quadTextureSprite ="GFX_generic_checkbox"
+				Orientation = "UPPER_LEFT"
+				clicksound = click_checkbox
+			}
+			iconType = {
 				name = "kyber_icon"
-				position = { x=345 y=1 }
+				position = { x=454 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 7
-				#pdx_tooltip = "PRODUCTION_MATERIALS_KYBER"
+				#pdx_tooltip = "PRODUCTION_MATERIALS_COAL"
 			}
 
 			buttonType = {
 				name = "kyber_checkbox"
-				position = { x = 369 y = 1 }
+				position = { x = 484 y = 1 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
-
-			buttonType = {
+			iconType = {
 				name = "wood_icon"
-				position = { x=403 y=1 }
+				position = { x=514 y=2 }
 				spriteType = "GFX_resources_strip"
 				frame = 8
-				#pdx_tooltip = "PRODUCTION_MATERIALS_WOOD"
+				#pdx_tooltip = "PRODUCTION_MATERIALS_COAL"
 			}
 
 			buttonType = {
 				name = "wood_checkbox"
-				position = { x=427 y = 1 }
+				position = { x = 545 y = 2 }
 				quadTextureSprite ="GFX_generic_checkbox"
 				Orientation = "UPPER_LEFT"
 				clicksound = click_checkbox
 			}
+			
+			
 		}
 
 		buttonType = {
@@ -1421,7 +1289,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "production_equipment_window"
 		position = { x=-356 y=78}
-		show_position = { x=539 y =78 }
+		show_position = { x=600 y =78 }
 		show_animation_type = decelerated
 		hide_animation_type = accelerated
 		animation_time = 300
@@ -1436,7 +1304,7 @@ guiTypes = {
 
 		containerWindowType = {
 			name = "equipments"
-			position = { x=0 y=112 }
+			position = { x=0 y=144 }
 			size = { width=100%% height=100%% }
 			verticalScrollbar = "right_vertical_slider"
 			vertical_scroll_step = 41
@@ -1475,16 +1343,16 @@ guiTypes = {
 			iconType = {
 				name ="MIO_icon"
 				spriteType = "GFX_industrial_manufacturer_icon"
-				position = { x= 5 y = 3 }
+				position = { x= 8 y = 8 }
 				Orientation = "UPPER_LEFT"
 			}
 		
 			instantTextBoxType = {
 				name ="available_MIOs"
-				position = { x= 40 y = 8 }
+				position = { x= 30 y = 8 }
 				font = "hoi_18mbs"
 				text = "999"
-				format = left
+				format = center
 				maxWidth = 30
 				maxHeight = 24
 				fixedsize = yes
@@ -1523,7 +1391,7 @@ guiTypes = {
 		containerWindowType = {
 			name = "ship_filters"
 			position = { x = 12 y = 50 }
-			size = { width = 460 height = 64 }
+			size = { width = 460 height = 96 }
 			margin = { top = 4 left = 4 bottom = 4 right = 4 }
 			clipping = no
 
@@ -1570,7 +1438,7 @@ guiTypes = {
 	containerWindowType = {
 		name = "production_deployment_window"
 		position = { x=-356 y=78}
-		show_position = { x=540 y =78 }
+		show_position = { x=600 y =78 }
 		show_animation_type = decelerated
 		hide_animation_type = accelerated
 		animation_time = 300
@@ -1636,7 +1504,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "production_military_line_entry"
-		position = { x=0 y=28 }
+		position = { x=0 y=0 }
 		size = { width=500 height=111 }
 		clipping = no
 
@@ -1979,7 +1847,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "production_military_line_entry_collapsed"
-		position = { x=0 y=28 }
+		position = { x=0 y=0 }
 		size = { width=500 height=63 }
 		clipping = no
 
@@ -2018,7 +1886,7 @@ guiTypes = {
 			position = { x= 195 y = 1 }
 			spriteType = "GFX_attach_manufacturer"
 			scale = 0.45
-		}	
+		}		
 
 		instantTextboxType = {
 			name = "priority"
@@ -2300,7 +2168,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "production_military_new_line_entry"
-		position = { x=0 y=28 }
+		position = { x=0 y=0 }
 		size = { width=500 height= 108 }
 		clipping = no
 
@@ -2575,7 +2443,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "production_naval_line_entry"
-		position = { x=0 y=28 }
+		position = { x=0 y=0 }
 		size = { width=513 height=111 }
 		clipping = no
 
@@ -2709,10 +2577,9 @@ guiTypes = {
 
 		buttonType = {
 			name = "carrier_air_wing_composition"
-			position = { x=245 y=73 }
+			position = { x=245 y=50 }
 			quadTextureSprite = "GFX_carrier_airwing_comp_button"
 			clicksound = click_default
-			pdx_tooltip = CARRIER_AIR_WING_COMPOSITION_TITLE
 		}
 
 		instantTextboxType = {
@@ -2945,7 +2812,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "production_naval_line_entry_collapsed"
-		position = { x=0 y=28 }
+		position = { x=0 y=0 }
 		size = { width=513 height=63 }
 		clipping = no
 
@@ -3683,8 +3550,9 @@ guiTypes = {
 		iconType = {
 			name ="equipment_icon"
 			spriteType = "GFX_technology_medium"
-			position = { x=158 y=76 }
-			scale=0.8
+			#position = { x=158 y=76 }
+			position = { x=102 y=72 }
+			scale=1
 			centerposition = yes
 			alwaystransparent = yes
 		}
@@ -4330,7 +4198,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "production_naval_new_line_entry"
-		position = { x=0 y=28 }
+		position = { x=0 y=0 }
 		size = { width=513 height= 108 }
 		clipping = no
 
@@ -4478,7 +4346,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "military_equipment_info_entry"
-		position = { x=0 y=28 }
+		position = { x=0 y=0 }
 		size = { width=342 height= 80 }
 		clipping = no
 
@@ -4539,7 +4407,7 @@ guiTypes = {
 				format = "LOWER_LEFT"
 			}
 		}
-
+		
 		iconType = {
 			name ="equipment_designer"
 			spriteType = "GFX_tech_idea_bg"
@@ -4760,6 +4628,23 @@ guiTypes = {
 				max_slots = { x = 8 y = 2 }
 				format = "UPPER_LEFT"
 			}
+		}
+		
+		iconType = {
+			name ="dominance_icon"
+			spriteType = "GFX_naval_dominance_support_strip"
+			position = { x= 310 y = 8 }
+			alwaystransparent = yes
+		}
+
+		instantTextboxType = {
+			name = "dominance_value"
+			position = { x = 343 y = 8 }
+			textureFile = ""
+			font = "hoi_16mbs"
+			maxWidth = 50
+			maxHeight = 20
+			format = left
 		}
 
 		gridBoxType = {
@@ -5017,5 +4902,44 @@ guiTypes = {
 			max_slots_vertical = 1
 			format = "UPPER_LEFT"
 		}
+	}
+
+	containerWindowType = {
+		name = "resource_strip_item"
+		position = { x=0 y=0 }
+		size = { width = 60 height = 30 }
+		clipping = no
+
+		buttonType = {
+			name = "button"
+			quadTextureSprite ="resource_item_background"
+		}
+
+		iconType = {
+			name = "energy_ratio_anim"
+			spriteType = "GFX_ongoing_contruction_anim"
+			position = { x = 5 y = 5 }
+		}
+
+		iconType = {
+			name = "icon"
+			position = { x=4 y=2 }
+			spriteType = "GFX_resources_strip"
+			alwaystransparent = yes
+		}
+		
+		instantTextboxType = {
+			name = "value"
+			position = { x=30 y=7 }
+			font = "hoi_16mbs"
+			fixedsize = yes
+			text = "15"
+			maxWidth = 50
+			maxHeight = 30
+			format = left
+			orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}	
+
 	}
 }

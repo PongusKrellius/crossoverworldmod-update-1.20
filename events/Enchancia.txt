@@ -3466,11 +3466,11 @@ country_event = { #Sofia's 17th birthday
 		name = enchancia.81.a
 		hidden_effect = {
 			set_country_leader_portrait = {
-				ideology = administrative_monarchy
+				ideology = monarchism
 				portrait = GFX_portrait_ENC_sofia_older
 			}
 			set_country_leader_portrait = {
-				ideology = centrism
+				ideology = democratic
 				portrait = GFX_portrait_ENC_sofia_older
 			}
 			ENC_sofia_character = {
@@ -3541,16 +3541,10 @@ country_event = { #Amber's 17th birthday
 	is_triggered_only = yes
 
 	option = { #Happy birthday!
-		trigger = {
-			OR = {
-				has_country_leader = {
-    				name = "Amber I"
-    				ruling_only = yes
-				}
+		trigger = { 
 				has_country_leader = {
     				name = "Miranda"
     				ruling_only = yes
-				}
 			}
 		}
 		name = enchancia.81.a
@@ -3581,6 +3575,7 @@ country_event = { #Amber's 17th birthday
 						}
 						add_corps_commander_role = {
 							character = ENC_james_adult_character
+
 							skill = 3
 							attack_skill = 3
 							defense_skill = 3
@@ -3588,30 +3583,49 @@ country_event = { #Amber's 17th birthday
 							logistics_skill = 3
 						}
 					}
+				set_country_leader_portrait = {
+					ideology = monarchism
+					portrait = GFX_portrait_ENC_amber_older
 				}
 				set_country_leader_portrait = {
+					ideology = democratic
+					portrait = GFX_portrait_ENC_amber_older
+				}
+				ENC_amber_older_character = {
+				remove_country_leader_trait = underage_monarch
+				add_country_leader_role = {
+				character = ENC_amber_older_character
+				promote_leader = yes
+				country_leader = {
 					ideology = administrative_monarchy
-					portrait = GFX_portrait_ENC_amber_older
+					expire = "1965.1.1.1"
+					traits = {  }
 				}
-				set_country_leader_portrait = {
-					ideology = centrism
-					portrait = GFX_portrait_ENC_amber_older
-				}
-				ENC_amber_character = {
-					remove_country_leader_trait = underage_monarch
+			}
+		}
 				}
 				else = {
 					set_country_leader_portrait = {
-						ideology = administrative_monarchy
+						ideology = monarchism
 						portrait = GFX_portrait_ENC_amber_older
 					}
 					set_country_leader_portrait = {
-						ideology = centrism
+						ideology = democratic
 						portrait = GFX_portrait_ENC_amber_older
 					}
-					ENC_amber_character = {
-						remove_country_leader_trait = underage_monarch
-					}
+					ENC_amber_older_character = {
+				remove_country_leader_trait = underage_monarch
+				add_country_leader_role = {
+				character = ENC_amber_older_character
+				promote_leader = yes
+				country_leader = {
+					ideology = administrative_monarchy
+					expire = "1965.1.1.1"
+					traits = {  }
+				}
+			}
+		}  
+				}                             
 					if = {
 						limit = {
 							NOT = {
@@ -3633,11 +3647,10 @@ country_event = { #Amber's 17th birthday
 								defense_skill = 3
 								planning_skill = 3
 								logistics_skill = 3
+								}
 							}
-						}
 					}
 				}
-			}
 		}
 	}
 
@@ -3663,11 +3676,12 @@ country_event = { #Amber's 17th birthday
 					defense_skill = 3
 					planning_skill = 3
 					logistics_skill = 3
+					}
 				}
 			}
 		}
 	}
-}
+
 
 country_event = { #James' 17th birthday
 	id = enchancia.83
@@ -3682,11 +3696,11 @@ country_event = { #James' 17th birthday
 		name = enchancia.81.a
 		hidden_effect = {
 			set_country_leader_portrait = {
-				ideology = administrative_monarchy
+				ideology = monarchism
 				portrait = GFX_portrait_ENC_james_older
 			}
 			set_country_leader_portrait = {
-				ideology = centrism
+				ideology = democratic
 				portrait = GFX_portrait_ENC_james_older
 			}
 			ENC_james_character = {

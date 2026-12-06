@@ -3,9 +3,9 @@ state={
 	name="STATE_742"
 	state_category = city
 	resources = {
-		steel = 32
-		tungsten = 13
-		aluminium = 16
+		steel = 22
+		tungsten = 8
+		aluminium = 31
 		chromium = 10
 	}
 	provinces={

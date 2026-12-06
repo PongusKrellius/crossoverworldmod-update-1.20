@@ -73,7 +73,16 @@ if = {
 		has_dlc = "By Blood Alone"
 	}
 	create_equipment_variant = {
-	#	name = "TBA"
+		name = "TBA"
+		type = small_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "TBA"
 		type = small_plane_cas_airframe_1
 		modules = {
 			fixed_main_weapon_slot = bomb_locks
@@ -126,13 +135,32 @@ if = {
 		improved_ship_torpedo_launcher = 1
 		basic_battery = 1
 		basic_light_battery = 1
-		basic_medium_battery = 1
 		basic_heavy_battery = 1
 		basic_depth_charges = 1
 		sonar = 1
 		basic_cruiser_armor_scheme = 1
 	}
 	set_naval_oob = FLO_1936_naval_mtg
+}
+
+if = {
+	limit = {
+		has_dlc = "No Step Back"
+	}
+	create_equipment_variant = { 
+		name = "Blitz Tank"
+		type = light_tank_chassis_2
+		modules = {
+			main_armament_slot = tank_small_cannon
+			turret_type_slot = tank_light_two_man_tank_turret
+			engine_type_slot = tank_gasoline_engine
+			special_type_slot_1 = tank_radio_1
+		}
+		upgrades = {
+			tank_nsb_engine_upgrade = 3
+			tank_nsb_armor_upgrade = 3
+		}
+	}
 }
 
 set_research_slots = 5
@@ -145,7 +173,7 @@ add_ideas = {
 	GUP_pravda
 }
 
-create_faction = fh_pact
+create_faction_from_template = fh_pact
 
 set_convoys = 50
 
@@ -161,12 +189,6 @@ set_popularities = {
 	monarchism = 0
 }
 
-set_politics = {
-	ruling_party = communism
-	last_election = "1930.7.1"
-	election_frequency = 72
-	elections_allowed = no
-}
 
 set_stability = 0.85
 
@@ -178,3 +200,10 @@ recruit_character = FLO_juldarami
 recruit_character = FLO_murori
 recruit_character = FLO_high_military_council
 recruit_character = FLO_yang_ye
+
+set_politics = {
+	ruling_party = communism
+	last_election = "1930.7.1"
+	election_frequency = 72
+	elections_allowed = no
+}

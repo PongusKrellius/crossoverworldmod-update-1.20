@@ -3,8 +3,8 @@ state={
 	name="STATE_907"
 	state_category = city
 	resources={
-		steel=26
-		aluminium=10
+		steel=12
+		aluminium=11
 	}
 	history = {
 		add_core_of = WEK

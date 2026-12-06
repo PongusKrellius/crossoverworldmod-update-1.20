@@ -767,6 +767,7 @@ focus_tree = {
 		} 
 
 		completion_reward = {
+		custom_effect_tooltip = GON_crush_them_all
 			add_ideas = {
 				GON_decreasing_monarchists
 			}
@@ -1071,7 +1072,7 @@ focus_tree = {
 
 		completion_reward = {
 			add_political_power = 50
-			create_faction = gongmen_pact
+			create_faction_from_template = gongmen_pact
 		}		
 	}
 
@@ -1114,7 +1115,7 @@ focus_tree = {
 		icon = GFX_goal_generic_intelligence_exchange
 		x = 7
 		y = 7
-		cost = 36
+		cost = 34
 		available_if_capitulated = yes 
 		available = {
 			NOT = {
@@ -1123,7 +1124,7 @@ focus_tree = {
 		}
 
 		ai_will_do = { 
-			factor = 1
+			factor = 2
 		} 
 		completion_reward = { 
 			swap_ideas = {
@@ -1868,7 +1869,7 @@ focus_tree = {
 				NOT = {
 					state = 632
 				}
-				is_owned_by = GON
+				is_controlled_by_ROOT_or_subject = yes				
 			}
 		}
 

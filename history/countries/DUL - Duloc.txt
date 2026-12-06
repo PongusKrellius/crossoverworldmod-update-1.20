@@ -52,6 +52,12 @@ set_popularities = {
 		
 	monarchism = 100
 }
+add_tech_bonus = {
+    	bonus = 3
+    	ahead_reduction = 2
+    	uses = 1
+    	category = infantry_weapons
+	}
 
 set_politics = {
 	ruling_party = monarchism
@@ -66,3 +72,4 @@ recruit_character = DUL_lord_farquaad
 recruit_character = DUL_placeholder
 recruit_character = DUL_thelonious
 recruit_character = DUL_lucas_white
+recruit_character = DUL_fallen_government

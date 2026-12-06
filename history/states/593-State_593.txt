@@ -4,6 +4,10 @@ state={
 	provinces={
 		3137 3231 4019 4115 8719 8742 8755 8787 8831 8888 8917 
 	}
+		resources = {
+		steel = 5
+		coal = 35
+	}
 	state_category = rural
 	manpower=200000
 	buildings_max_level_factor=1.000

@@ -39,13 +39,13 @@ add_ideas = {
 	ENC_golden_age
 }
 
-create_faction = threekingdoms
+create_faction_from_template = threekingdoms
 add_to_faction = ENC
 add_to_faction = WEI
 add_to_faction = KHA
 
 
-set_convoys = 50
+set_convoys = 60
 
 set_popularities = {
 	democratic = 0
@@ -72,6 +72,8 @@ recruit_character = ENC_cedric
 recruit_character = ENC_roland_ii
 recruit_character = ENC_council_of_artisans
 recruit_character = ENC_lord_gilbert
+recruit_character = ENC_aunt_tilly
+recruit_character = ENC_admiral_hornpipe
 recruit_character = ENC_leopold_murphy
 recruit_character = ENC_gwen
 recruit_character = ENC_miranda_character

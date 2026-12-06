@@ -7,8 +7,8 @@ state={
 	}
 	resources={
 		rubber=15
-		chromium=13
-		tungsten=8
+		chromium=26
+		coal = 29
 	}
 	manpower=1200000
 	state_category=city

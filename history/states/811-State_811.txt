@@ -3,9 +3,8 @@ state={
 	name="STATE_811"
 	state_category = metropolis
 	resources={
-		steel=60
-		chromium=24
-		aluminium=27
+		steel = 30
+		aluminium=47
 	}
 	history = {
 		add_core_of = FRI

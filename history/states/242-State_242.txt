@@ -6,7 +6,7 @@ state={
 		owner = ENC
 		add_core_of = ENC
 		buildings = {
-			arms_factory = 2
+			arms_factory = 3
 			industrial_complex = 2
 			infrastructure = 2
 			dockyard = 3
@@ -20,6 +20,7 @@ state={
 	}
 	resources = {
 		steel = 20
+		coal = 12
 	}
 	provinces={
 		19 2359 3010 6637 6669 6685 6721 6750 

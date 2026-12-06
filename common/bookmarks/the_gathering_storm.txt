@@ -4,42 +4,31 @@ bookmarks = {
 		desc = "CGATHERING_STORM_DESC"
 		date = 1936.1.1.12
 		picture = "GFX_select_date_1936"
-		default_country = "MAI"
 		default = yes
 		
-		"MAI"={
-			history = "MAI_GATHERING_STORM_DESC"
+		"DIO"={
+			history = "DIO_GATHERING_STORM_DESC"
 			ideas = {
 				modern_tech_idea
-				MAI_fighting_with_commies
-				MAI_landlocked
 			}
 			focuses = {
-				
-				MAI_royal_convention
-				MAI_children_parliament_focus
+				DIO_pucci_plan
+				DIO_enya_plan
+				DIO_the_way_to_heaven
 			}
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
 		}
 		
-		"GRN"={
-			history = "GRN_GATHERING_STORM_DESC"
+	"JPN"={
+			history = "JPN_GATHERING_STORM_DESC"
 			ideas = {
-				middleage_tech
-				GRN_limited_staff
+				modern_tech_idea
+				JPN_courts_and_presidents
 			}
 			focuses = {
-				GRN_economy_plan
-				GRN_establish_eastern_continent_treaty
-				GRN_coronation_of_tabaluga
+				JPN_president_wright
+				JPN_president_edgeworth
+				JPN_manifest_freedom
 			}
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
 		}
 
 		"FLO"={
@@ -56,10 +45,6 @@ bookmarks = {
 			}
 		}
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-		}
-
 		"ENC"={
 			history = "ENC_GATHERING_STORM_DESC"
 			ideas = {
@@ -72,41 +57,36 @@ bookmarks = {
 				ENC_the_dunwiddie_miracle
 			}
 		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-		}
-
-		"DIO"={
-			history = "DIO_GATHERING_STORM_DESC"
+		"MAI"={
+			history = "MAI_GATHERING_STORM_DESC"
 			ideas = {
 				modern_tech_idea
+				MAI_fighting_with_commies
+				MAI_landlocked
 			}
 			focuses = {
-				DIO_pucci_plan
-				DIO_enya_plan
-				DIO_the_way_to_heaven
+				
+				MAI_royal_convention
+				MAI_children_parliament_focus
 			}
 		}
-
-		"JPN"={
-			history = "JPN_GATHERING_STORM_DESC"
+		
+		"GRN"={
+			history = "GRN_GATHERING_STORM_DESC"
 			ideas = {
-				modern_tech_idea
-				JPN_courts_and_presidents
+				middleage_tech
+				GRN_limited_staff
 			}
 			focuses = {
-				JPN_president_wright
-				JPN_president_edgeworth
-				JPN_manifest_freedom
+				GRN_economy_plan
+				GRN_establish_eastern_continent_treaty
+				GRN_coronation_of_tabaluga
 			}
 		}
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-		}
 
 		"SIO"={
+			minor = yes
 			history = "SIO_GATHERING_STORM_DESC"
 			ideas = {
 				middleage_tech
@@ -116,43 +96,6 @@ bookmarks = {
 				SIO_were_back_sandman
 				SIO_future_of_the_tribes
 			}
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-		}
-
-		"TSA"={
-			history = "TSA_GATHERING_STORM_DESC"
-			ideas = {
-				modern_tech_idea
-			}
-			focuses = {
-				TSA_elections_of_1936
-				TSA_proclaim_doofania
-				TSA_bastion_of_democracy
-			}
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-		}
-
-		"SWA"={
-			history = "SWA_GATHERING_STORM_DESC"
-			ideas = {
-				middleage_tech
-				
-			}
-			focuses = {
-				SWA_the_sharpest_tools_in_the_shed
-				SWA_or_not
-				SWA_and_all_i_got_was_this_lousy_duloc_land
-			}
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
 		}
 
 		"GON"={
@@ -171,11 +114,6 @@ bookmarks = {
 
 		#HERE COME THE MINORS
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
 		"FRI"={
 			minor = yes
 			history = "FRI_GATHERING_STORM_DESC"
@@ -190,11 +128,32 @@ bookmarks = {
 			}
 		}
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
+	"TSA"={
 			minor = yes
+			history = "TSA_GATHERING_STORM_DESC"
+			ideas = {
+				modern_tech_idea
+			}
+			focuses = {
+				TSA_elections_of_1936
+				TSA_proclaim_doofania
+				TSA_bastion_of_democracy
+			}
 		}
 
+		"SWA"={
+			minor = yes
+			history = "SWA_GATHERING_STORM_DESC"
+			ideas = {
+				middleage_tech
+				
+			}
+			focuses = {
+				SWA_the_sharpest_tools_in_the_shed
+				SWA_or_not
+				SWA_and_all_i_got_was_this_lousy_duloc_land
+			}
+		}
 		"FLE"={
 			minor = yes
 			history = "FLE_GATHERING_STORM_DESC"
@@ -209,17 +168,6 @@ bookmarks = {
 				FLE_the_path_of_freedom
 			}
 		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
 		"DES"={
 			minor = yes
 			history = "DES_GATHERING_STORM_DESC"
@@ -231,11 +179,6 @@ bookmarks = {
 				DES_take_care_of_sioux_tribe
 				DES_demand_reclaimed_fields
 			}
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
 		}
 
 		"ICW"={
@@ -252,25 +195,6 @@ bookmarks = {
 			}
 		}
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
 
 	#	"WOL"={
 	#		minor = yes
@@ -282,27 +206,6 @@ bookmarks = {
 	#			
 	#		}
 	#	}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
 		"AVA"={
 			minor = yes
 			history = "AVA_GATHERING_STORM_DESC"
@@ -317,27 +220,6 @@ bookmarks = {
 				AVA_clear_the_remnants_of_shuriki_rule
 			}
 		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
 		"JOJ"={
 			minor = yes
 			history = "JOJ_GATHERING_STORM_DESC"
@@ -353,99 +235,9 @@ bookmarks = {
 
 		# MIDDLE ROW?
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
+	
 		"DUL"={
 			history = "DUL_GATHERING_STORM_DESC"
-			minor = yes
 			ideas = {
 				middleage_tech
 				DUL_ambitions_of_farquaad
@@ -456,11 +248,6 @@ bookmarks = {
 				DUL_proclaim_the_kingdom
 				DUL_army_modernization
 			}
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
 		}
 
 		"FFA"={
@@ -477,77 +264,7 @@ bookmarks = {
 			}
 		}
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
 
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		# BOTTOM ROW
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
-
-		"UNC"={
-			history = "OTHER_GATHERING_STORM_DESC_TCW"
-			minor = yes
-		}
 
 		"LAL"={
 			minor = yes
@@ -688,5 +405,10 @@ bookmarks = {
 			randomize_weather = 22345 # <- Obligatory in every bookmark !
 			#123 = { rain_light = yes }
 		}
+	}
+	bookmark = {
+	 	name = "dummy"
+	 	desc = "dummy"
+		date = 9999.1.1.12
 	}
 }

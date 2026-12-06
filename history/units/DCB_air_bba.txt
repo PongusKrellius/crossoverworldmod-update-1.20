@@ -5,24 +5,29 @@ air_wings = {
 		small_plane_airframe_1 =  {
 			owner = DCB
 			amount = 50
+			version_name = "Duck Plane"
 		}
 		small_plane_airframe_1 =  {
 			owner = DCB
 			amount = 50
+			version_name = "Duck Plane"
 		}
 		small_plane_cas_airframe_1 =  {
 			owner = DCB
 			amount = 50
+			version_name = "Duck Bomber"
 		}
 	}
 	711 = {
 		small_plane_airframe_1 =  {
 			owner = DCB
 			amount = 50
+			version_name = "Duck Plane"
 		}
 		small_plane_cas_airframe_1 =  {
 			owner = DCB
 			amount = 50
+			version_name = "Duck Bomber"
 		}
 	}
 }

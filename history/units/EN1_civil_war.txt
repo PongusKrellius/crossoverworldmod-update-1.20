@@ -153,4 +153,28 @@ units = {
 		division_template = "Eastern Militia"
 		start_experience_factor = 0.6
 	}
+	division = {
+		name = "23. Eastern Militia"
+		location = 1727
+		division_template = "Eastern Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "24. Eastern Militia"
+		location = 1727
+		division_template = "Eastern Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "25. Eastern Militia"
+		location = 1727
+		division_template = "Eastern Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "26. Eastern Militia"
+		location = 1727
+		division_template = "Eastern Militia"
+		start_experience_factor = 0.6
+	}
 }

@@ -135,4 +135,34 @@ units = {
 		division_template = "Northern Militia"
 		start_experience_factor = 0.6
 	}
+	division = {
+		name = "20. Northern Militia"
+		location = 2130
+		division_template = "Northern Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "21. Northern Militia"
+		location = 2130
+		division_template = "Northern Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "22. Northern Militia"
+		location = 2130
+		division_template = "Northern Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "23. Northern Militia"
+		location = 2130
+		division_template = "Northern Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "24. Northern Militia"
+		location = 2130
+		division_template = "Northern Militia"
+		start_experience_factor = 0.6
+	}
 }

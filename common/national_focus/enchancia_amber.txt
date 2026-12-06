@@ -26,7 +26,7 @@ focus_tree = {
 		} 
 		completion_reward = {
 			add_political_power = 100
-			add_stability = 0.05
+			add_stability = 0.10
 			hidden_effect = {
 				country_event = {
 					id = enchancia.64
@@ -162,7 +162,7 @@ focus_tree = {
 			factor = 5
 		} 
 		completion_reward = {
-			add_stability = 0.02
+			add_stability = 0.05
 			add_manpower = 7500
 		} 
 	}
@@ -187,6 +187,24 @@ focus_tree = {
 			factor = 5
 		} 
 		completion_reward = {
+		if = {
+				limit = {
+					has_idea = TCWMod_black_monday
+				}
+				remove_ideas = TCWMod_black_monday
+			}
+			if = {
+				limit = {
+					has_idea = TCWMod_black_monday2
+				}
+				remove_ideas = TCWMod_black_monday2
+			}
+			if = {
+				limit = {
+					has_idea = TCWMod_black_monday3
+				}
+				remove_ideas = TCWMod_black_monday3
+			}
 			166 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -321,6 +339,12 @@ focus_tree = {
 			factor = 5
 		} 
 		completion_reward = {
+		if = {
+				limit = {
+					has_idea = ENC_bandits
+				}
+				remove_ideas = ENC_bandits
+			}
 			add_ideas = {
 				ENC_rooting_out_radicals
 			}
@@ -940,8 +964,12 @@ focus_tree = {
     				modifier = TCWmod_generic_relations
 				}
 			}
-			create_faction = everrealm_defence_alliance
-		} 
+			create_faction_from_template = {
+				template = faction_template_defensive_democratic
+				name =  everrealm_defence_alliance
+				icon = GFX_faction_logo_generic_12
+			}
+		}
 	}
 
 	focus = { 

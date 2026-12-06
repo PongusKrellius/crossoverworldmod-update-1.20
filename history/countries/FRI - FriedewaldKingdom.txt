@@ -44,6 +44,34 @@ if = {
 			basic_medium_airframe = 1
 			iw_large_airframe = 1
 		}
+		create_equipment_variant = {
+		name = "Fighter I"
+		type = small_plane_airframe_1
+		modules = {
+			fixed_main_weapon_slot = light_mg_4x
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Bomber I"
+		type = small_plane_cas_airframe_1
+		modules = {
+			fixed_main_weapon_slot = bomb_locks
+			engine_type_slot = engine_1_1x
+			special_type_slot_1 = empty
+		}
+	}
+	create_equipment_variant = {
+		name = "Bigger Bomber"
+		type = medium_plane_airframe_1
+			modules = {
+				fixed_main_weapon_slot = medium_bomb_bay
+				engine_type_slot = engine_2_2x
+				special_type_slot_1 = empty
+				special_type_slot_2 = empty	
+			}
+	}
 	else = {
 		set_air_oob = "FRI_air_legacy"
 		set_technology = {
@@ -114,7 +142,6 @@ if = {
 		improved_ship_torpedo_launcher = 1
 		basic_battery = 1
 		basic_light_battery = 1
-		basic_medium_battery = 1
 		basic_heavy_battery = 1
 		basic_depth_charges = 1
 		sonar = 1
@@ -137,7 +164,7 @@ set_autonomy = {
 	autonomous_state = cr_colonial_government
 }
 
-set_convoys = 50
+set_convoys = 180
 
 set_popularities = {
 	democratic = 0
@@ -175,20 +202,4 @@ recruit_character = FRI_matthias_erzberger
 country_event = {
 	id = blackmonday.1
 	days = 67
-}
-
-if = {
-	limit = {
-		has_dlc = "By Blood Alone"
-	}
-	create_equipment_variant = {
-	#	name = "TBA"
-		type = small_plane_cas_airframe_1
-		modules = {
-			fixed_main_weapon_slot = bomb_locks
-			engine_type_slot = engine_1_1x
-			special_type_slot_1 = empty
-		}
-		icon = "GFX_GER_CAS1_medium"
-	}
 }

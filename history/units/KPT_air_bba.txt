@@ -2,9 +2,10 @@
 
 air_wings = {
 	874 = {
-		small_plane_airframe_0 =  {
+		small_plane_airframe_1 =  {
 			owner = KPT
 			amount = 100
+			version_name = "Fighter I"
 		}
 	}
 }

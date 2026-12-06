@@ -165,4 +165,10 @@ units = {
 		division_template = "Workers Militia"
 		start_experience_factor = 0.35
 	}
+	division = {
+		name = "25. Workers Militia"
+		location = 157
+		division_template = "Workers Militia"
+		start_experience_factor = 0.35
+	}
 }

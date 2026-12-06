@@ -91,6 +91,10 @@ technologies = {
 		enable_subunits = {
 			engineer
 		}
+			enable_subunits = {
+			limit = { has_dlc = "Thunder at Our Gates"}
+			hq_engineer
+		}
 		
 		path = {
 			leads_to_tech = tech_engineers2
@@ -282,7 +286,7 @@ technologies = {
 
 		light_flame_tank = {
 			urban = {
-				attack = 0.1
+				attack = 0.05
 			}
 			fort = {
 				attack = 0.10
@@ -290,7 +294,7 @@ technologies = {
 		}
 		medium_flame_tank = {
 			urban = {
-				attack = 0.1
+				attack = 0.05
 			}
 			fort = {
 				attack = 0.10
@@ -298,7 +302,7 @@ technologies = {
 		}
 		heavy_flame_tank = {
 			urban = {
-				attack = 0.1
+				attack = 0.05
 			}
 			fort = {
 				attack = 0.10
@@ -373,26 +377,26 @@ technologies = {
 
 		light_flame_tank = {
 			urban = {
-				attack = 0.1
+				attack = 0.05
 			}
 			fort = {
-				attack = 0.10
+				attack = 0.1
 			}
 		}
 		medium_flame_tank = {
 			urban = {
-				attack = 0.1
+				attack = 0.05
 			}
 			fort = {
-				attack = 0.10
+				attack = 0.1
 			}
 		}
 		heavy_flame_tank = {
 			urban = {
-				attack = 0.1
+				attack = 0.05
 			}
 			fort = {
-				attack = 0.10
+				attack = 0.1
 			}
 		}
 		research_cost = 2.0
@@ -439,6 +443,11 @@ technologies = {
 			mot_recon
 			armored_car_recon
 			light_tank_recon
+			
+		}
+		enable_subunits = {
+			limit = { has_dlc = "Thunder at Our Gates"}
+			hq_recon
 		}
 		
 		path = {
@@ -1513,7 +1522,6 @@ technologies = {
 			battalion_mult = {
 				category = category_all_armor
 				breakthrough = 0.01
-				add = yes
 			}
 		}
 

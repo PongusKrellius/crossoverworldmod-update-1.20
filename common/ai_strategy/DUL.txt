@@ -76,3 +76,77 @@ duloc_plays_alone_well_maybe_with_lechists = {
 		value = -7000
 	}
 }
+dul_army_build_early = {
+enable = {
+	original_tag = DUL
+}
+enable = {
+	num_of_military_factories > 6
+}
+abort = {
+	num_of_military_factories > 13
+}
+abort_when_not_enabled = yes
+ai_strategy = {
+    type = build_army
+    id = infantry
+    value = 27
+	}
+}
+dul_army_build_late = {
+allowed = {
+        original_tag = DUL
+    }
+enable = {
+	num_of_military_factories > 40
+	has_tech = interwar_antitank
+	has_tech = improved_infantry_weapons
+	OR = {
+	has_tech = basic_light_tank
+	has_tech = basic_light_tank_chassis
+	}
+}
+	abort = {
+		num_of_military_factories > 80
+	}
+abort_when_not_enabled = yes
+ai_strategy = {
+    type = equipment_production_min_factories
+    id = armor
+    value = 8
+}
+ai_strategy = {
+    type = equipment_production_min_factories
+    id = infantry
+    value = 10
+}
+ai_strategy = {
+    type = equipment_production_min_factories
+    id = artillery
+    value = 6
+	}
+}
+dul_research_guns = {
+	allowed = {
+        original_tag = DUL
+    }
+	enable = {
+		always = yes
+		}
+	abort = {
+		SWA = {
+		is_ai = no
+		}
+	}
+	abort_when_not_enabled = yes
+	ai_strategy = {
+		type = research_tech
+		id = infantry_weapons
+		value = 10000
+	}
+	ai_strategy = {
+		type = research_tech
+		id = basic_machine_tools
+		value = 10000
+	}
+}

@@ -2,6 +2,9 @@ state={
 	id=881
 	name="STATE_881"
 	state_category = rural
+	resources = {
+		chromium = 20
+	}
 	history = {
 		add_core_of = WEK
 		owner = WEK
@@ -14,5 +17,4 @@ state={
 	}
 	manpower=500000
 	buildings_max_level_factor=1.000
-	resources = { wood = 10 }
 }

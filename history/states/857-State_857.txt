@@ -4,7 +4,6 @@ state={
 	state_category = city
 	resources = {
 		rubber = 10
-		oil = 6
 		chromium = 15
 		steel = 15
 	}
@@ -26,5 +25,4 @@ state={
 	}
 	manpower=543127
 	buildings_max_level_factor=1.000
-	resources = { wood = 10 }
 }

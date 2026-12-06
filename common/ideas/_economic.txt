@@ -1,6 +1,7 @@
 ideas = {
 
 	economy = { 
+	use_list_view = yes
 		law = yes
 		undisturbed_isolation = {
 			
@@ -13,7 +14,7 @@ ideas = {
 			modifier = {
 				
 				
-				consumer_goods_factor = 0.50
+				consumer_goods_expected_value = 0.50
 				production_speed_industrial_complex_factor = -0.5
 				production_speed_arms_factory_factor = -0.5
 				production_speed_dockyard_factor = -0.5
@@ -27,6 +28,7 @@ ideas = {
 				max_fuel_factor = -0.45
 				fuel_gain_factor = -0.6
 				agency_upgrade_time = 1.0
+				factory_energy_consumption = -0.3
 			}
 			
 			allowed_to_remove = {
@@ -57,11 +59,13 @@ ideas = {
 				conversion_cost_mil_to_civ_factor = 0.4
 				generate_wargoal_tension = 1.00
 				join_faction_tension = 0.20
+				lend_lease_tension = 0.10
 				send_volunteers_tension = 0.20
 				guarantee_tension = 0.5
 				max_fuel_factor = -0.35
 				fuel_gain_factor = -0.5
 				agency_upgrade_time = 0.8
+				factory_energy_consumption = -0.3
 			}
 			allowed_to_remove = {
 				OR = {
@@ -89,6 +93,7 @@ ideas = {
 				conversion_cost_mil_to_civ_factor = 0.3
 				max_fuel_factor = -0.25
 				fuel_gain_factor = -0.4
+					factory_energy_consumption = -0.3
 			}
 			
 			default = yes
@@ -108,10 +113,11 @@ ideas = {
 			modifier = {
 				
 				
-				consumer_goods_factor = 0.3
+				consumer_goods_expected_value = 0.3
 				production_speed_industrial_complex_factor = -0.1
 				production_speed_arms_factory_factor = -0.1
 				fuel_gain_factor = -0.25
+				factory_energy_consumption = -0.15
 			}
 			
 			cancel_if_invalid = no
@@ -141,14 +147,13 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				
-				
-				consumer_goods_factor = 0.25
+				consumer_goods_expected_value = 0.25
 				production_speed_arms_factory_factor = 0.1
 				conversion_cost_civ_to_mil_factor= -0.1
 				conversion_cost_mil_to_civ_factor = -0.1
 				fuel_gain_factor = -0.1
 			}
+
 			
 			cancel_if_invalid = no
 			ai_will_do = {
@@ -187,14 +192,12 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				
-				
-				consumer_goods_factor = 0.2
+				consumer_goods_expected_value = 0.2
 				production_speed_arms_factory_factor = 0.2
 				conversion_cost_civ_to_mil_factor= -0.2
 				conversion_cost_mil_to_civ_factor = -0.2
+				factory_energy_consumption = 0.25
 			}
-			
 			cancel_if_invalid = no
 			ai_will_do = {
    				factor = 5
@@ -271,20 +274,20 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				
-				
-				consumer_goods_factor = 0.10
+				consumer_goods_expected_value = 0.15
 				conscription = -0.03
 				production_speed_arms_factory_factor = 0.3
 				conversion_cost_civ_to_mil_factor= -0.3
 				conversion_cost_mil_to_civ_factor = -0.3
+				factory_energy_consumption = 0.5
 			}
 			
 			cancel_if_invalid = no
 		}
 	}
 	
-	trade_laws = { 
+	trade_laws = {
+	use_list_view = yes 
 		law = yes
 
 		free_trade = {
@@ -321,8 +324,8 @@ ideas = {
 				research_speed_factor = 0.10
 				civilian_intel_to_others = 40.0
 				navy_intel_to_others = 20.0
+				cic_construction_boost_factor = 0.05
 			}
-			
 			cancel_if_invalid = no
 
 			ai_will_do = {
@@ -371,6 +374,7 @@ ideas = {
 				research_speed_factor = 0.05
 				civilian_intel_to_others = 20.0
 				navy_intel_to_others = 10.0
+				cic_construction_boost_factor = 0.1
 			}
 			
 			default = yes
@@ -437,8 +441,9 @@ ideas = {
 				research_speed_factor = 0.01
 				civilian_intel_to_others = 10.0
 				navy_intel_to_others = 5
+				lend_lease_tension = 0.10
 			}
-			
+
 			cancel_if_invalid = no
 
 			ai_will_do = {
@@ -502,7 +507,10 @@ ideas = {
 			modifier = {
 				min_export = 0
 				#civilian_intel_to_others = 0.0
+				lend_lease_tension = 0.20
+				cic_construction_boost = 0.1
 			}
+
 			
 			on_add = {
 				custom_effect_tooltip = closed_economy_TT

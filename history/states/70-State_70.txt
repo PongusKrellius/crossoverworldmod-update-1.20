@@ -12,10 +12,13 @@ state={
 			}
 		}
 	}
+	resources = {
+		coal = 10
+	}
 	provinces={
 		2120 3068 3161 10660 
 	}
 	manpower=215542
 	buildings_max_level_factor=1.000
-	resources = { wood = 10 }
+	resources = { wood = 27 }
 }

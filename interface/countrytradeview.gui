@@ -103,12 +103,6 @@ guiTypes = {
 			size = { width = 603 height = 156 }
 			verticalScrollbar = "right_vertical_slider"
 
-			iconType = {
-				name ="resources_bg"
-				spriteType = "GFX_trade_resource_bg"
-				position = {x=0 y=0}
-			}
-
 			instantTextboxType = {
 				name = "produced_title"
 				position = { x=12 y=36 }
@@ -180,7 +174,7 @@ guiTypes = {
 				position = { x = 130 y = 0 }
 				size = { width = 422 height = 100%% }
 				slotsize = { width = 68 height = 156 }
-				max_slots = { x = 8 y = 1 }
+				max_slots = { x = 9 y = 1 }
 				format = "UPPER_LEFT"
 			}
 		}
@@ -683,7 +677,7 @@ guiTypes = {
 		
 		buttonType = {
 			name = "background"
-			position = {x=0 y=0}
+			position = {x=3 y=10}
 			quadTextureSprite ="GFX_TRADE_resource_btn"
 			clicksound = click_checkbox
 		}

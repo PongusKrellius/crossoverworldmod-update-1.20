@@ -25,7 +25,7 @@ state={
 		}
 	}
 	resources = {
-		steel = 28
+		steel = 18
 		aluminium = 16
 	}
 }

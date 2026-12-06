@@ -141,4 +141,16 @@ units = {
 		division_template = "Cedric's Militia"
 		start_experience_factor = 0.6
 	}
+	division = {
+		name = "21. Cedric's Militia"
+		location = 131
+		division_template = "Cedric's Militia"
+		start_experience_factor = 0.6
+	}
+	division = {
+		name = "22. Cedric's Militia"
+		location = 131
+		division_template = "Cedric's Militia"
+		start_experience_factor = 0.6
+	}
 }

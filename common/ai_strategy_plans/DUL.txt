@@ -1,0 +1,131 @@
+dul_dont_get_eaten = {
+allowed = {
+        original_tag = DUL
+    }
+enable = {
+		DUL = {
+		has_completed_focus = DUL_deport_fairytale_creatures
+			}
+		}
+abort = {
+	OR = {
+		SWA = {
+		is_ai = no
+		}
+		FFA = {
+		is_ai = no
+		}
+	}
+}
+
+ 	ai_national_focuses = {
+    DUL_army_modernization
+    DUL_modern_army_training
+    DUL_study_foreign_armies
+    DUL_swords_to_rifles
+    DUL_knights_to_cavalry
+    DUL_horseback_training
+    DUL_catapults_to_cannons
+    DUL_cannon_mastery
+    DUL_doctrine_effort
+    DUL_doctrine_effort_2
+    DUL_military_academy
+    }
+    focus_factors = {
+		
+	}
+
+	research = {
+
+	}
+
+	ideas = {
+
+	}
+	weight = {
+		base = 1000
+	}
+}
+dul_actually_industrialize = {
+allowed = {
+        original_tag = DUL
+    }
+enable = {
+		DUL = {
+		has_completed_focus = DUL_the_marriage
+			}
+		}
+abort = {
+	has_war = yes
+}
+
+ 	ai_national_focuses = {
+    DUL_a_long_way_to_modernity
+    DUL_agricultural_reform
+    DUL_farmer_subsidies
+    DUL_land_reform
+    DUL_modern_farming_tools
+    }
+    focus_factors = {
+		
+	}
+
+	research = {
+
+	}
+
+	ideas = {
+
+	}
+	weight = {
+		base = 1000
+	}
+}
+dul_actually_industrialize_2 = {
+allowed = {
+        original_tag = DUL
+    }
+enable = {
+		FFA = {
+		exists = no
+		}
+		has_completed_focus = DUL_go_south
+		has_completed_focus = DUL_take_out_the_colony
+	}
+abort = {
+	has_war = yes
+}
+
+ 	ai_national_focuses = {
+ 	DUL_secretary_of_economy
+ 	DUL_economic_liberalization
+    DUL_attract_foreign_investment
+    DUL_tax_breaks
+ 	DUL_improve_productivity
+ 	DUL_bank_of_duloc
+	DUL_draft_industrialization_plan
+	DUL_prioritize_civilian_industry
+	DUL_import_manufacturing_tools
+	DUL_expand_workshops
+	DUL_infrastructure_modernization
+	DUL_brick_roads
+	DUL_university_of_duloc
+	DUL_further_modernization
+	DUL_factory_convertion
+	DUL_mass_industrialization
+    }
+    focus_factors = {
+		
+	}
+
+	research = {
+
+	}
+
+	ideas = {
+
+	}
+	weight = {
+		base = 1000
+	}
+}

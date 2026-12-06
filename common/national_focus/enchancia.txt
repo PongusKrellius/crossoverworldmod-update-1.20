@@ -173,6 +173,9 @@ focus_tree = {
 		} 
 		completion_reward = {
 			army_experience = 5
+			set_technology = {
+    		infantry_weapons = 1
+			}
 		} 
 	}
 
@@ -283,7 +286,9 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_political_power = -50
+			custom_effect_tooltip = tech_advance
+			tech_advance = yes
+			add_political_power = -75
 			add_popularity = {
     			ideology = communism
     			popularity = -0.05
@@ -317,7 +322,9 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_political_power = -50
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = tilly
+			add_political_power = -75
 			259 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -455,6 +462,8 @@ focus_tree = {
     				instant_build = yes
 				}
 			}
+			custom_effect_tooltip = tech_advance
+			tech_advance = yes
 		} 
 	}
 
@@ -472,7 +481,9 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_political_power = -250
+			add_political_power = -200
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = tilly
 			187 = {
 				add_building_construction = {
     				type = bunker
@@ -642,7 +653,7 @@ focus_tree = {
 		} 
 		completion_reward = {
 			add_political_power = 50
-			add_stability = 0.05
+			add_stability = 0.1
 		} 
 	}
 
@@ -660,7 +671,8 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_stability = 0.05
+		add_research_slot = 1
+			add_stability = 0.1
 			add_political_power = 50
 		} 
 	}
@@ -679,7 +691,7 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_stability = 0.02
+			add_stability = 0.05
 			add_political_power = 50
 		} 
 	}
@@ -698,6 +710,12 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
+			if = {
+				limit = {
+					has_idea = TCWMod_black_monday_nondev
+				}
+				remove_ideas = TCWMod_black_monday_nondev
+			}
 			every_owned_state = {
 				add_building_construction = {
     				type = infrastructure
@@ -760,6 +778,11 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
+		custom_effect_tooltip = tech_advance
+		tech_advance = yes
+			hidden_effect = {
+				middleage_to_preindustrial = yes
+			}
 			166 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -829,7 +852,7 @@ focus_tree = {
 		} 
 		completion_reward = {
 			add_political_power = 50
-			add_stability = 0.05
+			add_stability = 0.1
 			add_timed_idea = {
 				idea = ENC_democratization
 				days = 200
@@ -851,7 +874,8 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_stability = 0.05
+		add_research_slot = 1
+			add_stability = 0.1
 			add_political_power = 50
 		} 
 	}
@@ -870,7 +894,7 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_stability = 0.02
+			add_stability = 0.05
 			add_political_power = 50
 		} 
 	}
@@ -889,6 +913,12 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
+if = {
+				limit = {
+					has_idea = TCWMod_black_monday_nondev
+				}
+				remove_ideas = TCWMod_black_monday_nondev
+			}
 			every_owned_state = {
 				add_building_construction = {
     				type = infrastructure
@@ -951,6 +981,11 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
+		custom_effect_tooltip = tech_advance
+		tech_advance = yes
+			hidden_effect = {
+				preindustrial_to_premodern = yes
+			}
 			166 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -1017,7 +1052,7 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_stability = 0.02
+			add_stability = 0.05
 			country_event = {
 				id = enchancia.49
 				days = 1
@@ -1046,7 +1081,7 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			add_stability = 0.02
+			add_stability = 0.05
 			country_event = {
 				id = enchancia.50
 				days = 1
@@ -1069,6 +1104,12 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
+		if = {
+				limit = {
+					has_idea = ENC_bandits
+				}
+				remove_ideas = ENC_bandits
+			}
 			add_ideas = {
 				ENC_rooting_out_radicals
 			}
@@ -1089,24 +1130,13 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			WEI = {
-				country_event = {
-					id = enchancia.51
-					days = 1
-				}
-			}
-			KHA = {
-				country_event = {
-					id = enchancia.51
-					days = 1
-				}
-			}
-		} 
+			create_faction_from_template = threekingdoms
+		}
 	}
 
 	focus = { 
-		id = ENC_request_gate
-		icon = GFX_goal_generic_improve_relations
+		id = ENC_civil_war_lessons
+		icon = GFX_goal_generic_army_doctrines
 		x = 21
 		y = 4
 		cost = 7
@@ -1114,22 +1144,21 @@ focus_tree = {
 		prerequisite = {
 			focus = ENC_root_out_radicals
 		}
-		bypass = {
-			ISL = {
-				NOT = {
-					controls_state = 330
-				}
-			}
-		}
 		ai_will_do = { 
 			factor = 1
 		} 
 		completion_reward = {
-			ISL = {
-				country_event = {
-					id = enchancia.52
-					days = 1
-				}
+			add_tech_bonus = {
+			name = arty_boost
+			bonus = 1.5
+			uses = 2
+			category = artillery
+			}
+			add_tech_bonus = {
+			name = gun_boost
+			bonus = 1.5
+			uses = 1
+			category = infantry_weapons
 			}
 		} 
 	}
@@ -1154,7 +1183,7 @@ focus_tree = {
 			focus = ENC_restore_trikingdom
 		}
 		prerequisite = {
-			focus = ENC_request_gate
+			focus = ENC_civil_war_lessons
 		}
 		ai_will_do = { 
 			factor = 1
@@ -1186,7 +1215,7 @@ focus_tree = {
 			focus = ENC_restore_trikingdom
 		}
 		prerequisite = {
-			focus = ENC_request_gate
+			focus = ENC_civil_war_lessons
 		}
 		ai_will_do = { 
 			factor = 1
@@ -1203,7 +1232,7 @@ focus_tree = {
 		icon = GFX_goal_generic_construction
 		x = 20
 		y = 6
-		cost = 57
+		cost = 40
 		available_if_capitulated = yes 
 		prerequisite = {
 			focus = ENC_winslow_are_back
@@ -1213,68 +1242,16 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = middleage_tech
-				add_idea = modern_tech_idea
-			}
-			add_research_slot = 3
-			add_political_power = -500
+			tech_advance = yes
+			add_research_slot = 2
+			add_political_power = -350
 			add_stability = 0.05
+			custom_effect_tooltip = tech_advance
+			tech_advance = yes
 			hidden_effect = {
-				set_technology = {
-					gw_artillery = 1
-					early_fighter = 1
-				}
-				if = {
-					limit = {
-						not = { has_dlc = "Man the Guns" }
-					}
-					set_technology = {
-						early_submarine = 1
-		basic_submarine = 1
-		early_destroyer = 1
-		basic_destroyer = 1
-		early_light_cruiser = 1
-		basic_light_cruiser = 1
-		early_heavy_cruiser = 1
-		basic_heavy_cruiser = 1
-		early_battleship = 1
-		basic_battleship = 1
-		early_battlecruiser = 1
-		transport = 1
-					}
-				}
-				if = {
-					limit = {
-						has_dlc = "Man the Guns"
-					}
-					set_technology = {
-						basic_naval_mines = 1
-		submarine_mine_laying = 1
-		early_ship_hull_light = 1
-		basic_ship_hull_light = 1
-		early_ship_hull_cruiser = 1
-		basic_ship_hull_cruiser = 1
-		early_ship_hull_heavy = 1
-		basic_ship_hull_heavy = 1
-		panzerschiffe = 1
-		pre_dreadnoughts = 1
-		early_ship_hull_submarine = 1
-		basic_ship_hull_submarine = 1
-		mtg_transport = 1
-		basic_torpedo = 1
-		improved_ship_torpedo_launcher = 1
-		basic_battery = 1
-		basic_light_battery = 1
-		basic_medium_battery = 1
-		basic_heavy_battery = 1
-		basic_depth_charges = 1
-		sonar = 1
-		basic_cruiser_armor_scheme = 1
-					}	
-				}
+				premodern_to_modern = yes
 			}
-		} 
+		}
 	}
 
 	focus = { 
@@ -1447,10 +1424,8 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = middleage_tech
-				add_idea = pre-industrial_tech
-			}
+			custom_effect_tooltip = tech_advance
+			tech_advance = yes
 			hidden_effect = {
 				if = {
 					limit = {
@@ -1499,10 +1474,8 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = pre-industrial_tech
-				add_idea = pre-modern_tech
-			}
+			custom_effect_tooltip = tech_advance
+			tech_advance = yes
 			add_research_slot = 1
 		} 
 	}
@@ -1580,8 +1553,21 @@ focus_tree = {
 			factor = 1
 		} 
 		completion_reward = {
+		if = {
+		limit = {
+			ISL = {
+					controls_state = 330
+			}
+		}
+		ISL = {
+				country_event = {
+					id = enchancia.52
+					days = 1
+				}
+			}
+		}
 			add_political_power = 100
-		} 
+		}
 	}
 
 	focus = { 
@@ -1995,7 +1981,7 @@ focus_tree = {
 	}
 
 	focus = { 
-		id = ENC_safeguard_wei-ling
+		id = ENC_liberate_wei_ling
 		icon = GFX_goal_generic_defence
 		x = 15
 		y = 9
@@ -2004,23 +1990,21 @@ focus_tree = {
 		prerequisite = {
 			focus = ENC_beacon_on_the_west
 		}
+		bypass = {
+			WEI = {
+				has_government = monarchism
+			}
+		}
 		ai_will_do = { 
 			factor = 1
 		} 
 		completion_reward = {
-			if = {
-				limit = {
-					NOT = {
-						WEI = {
-							is_guaranteed_by = ENC
-						}
-					}
-				}
-				give_guarantee = WEI
+			declare_war_on = {
+				target = WLC
+				type = topple_government
 			}
-		} 
+		}
 	}
-
 	focus = { 
 		id = ENC_prepare_the_roads
 		icon = GFX_goal_generic_construct_infrastructure
@@ -2029,7 +2013,7 @@ focus_tree = {
 		cost = 10
 		available_if_capitulated = yes 
 		prerequisite = {
-			focus = ENC_safeguard_wei-ling
+			focus = ENC_liberate_wei_ling
 		}
 		ai_will_do = { 
 			factor = 1
@@ -2053,7 +2037,7 @@ focus_tree = {
 		cost = 10
 		available_if_capitulated = yes 
 		prerequisite = {
-			focus = ENC_safeguard_wei-ling
+			focus = ENC_liberate_wei_ling
 		}
 		ai_will_do = { 
 			factor = 1
@@ -2153,7 +2137,7 @@ focus_tree = {
 				target = COR
 				type = topple_government
 			}
-		} 
+		}
 	}
 
 	focus = { 

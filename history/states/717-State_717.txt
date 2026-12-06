@@ -3,8 +3,8 @@ state={
 	name="STATE_717"
 	state_category = rural
 	resources = {
-		rubber = 5
-		oil = 4
+		rubber = 8
+		oil = 6
 	}
 	history = {
 		owner = AVA
@@ -18,5 +18,4 @@ state={
 	}
 	manpower=215542
 	buildings_max_level_factor=1.000
-	resources = { wood = 10 }
 }

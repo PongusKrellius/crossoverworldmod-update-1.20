@@ -3,10 +3,10 @@ state={
 	name="STATE_812"
 	state_category = large_city
 	resources={
-		steel=37
+		steel=21
 		tungsten=16
-		chromium=12
-		aluminium=19
+		chromium=10
+		aluminium=13
 	}
 	history = {
 		add_core_of = MAI

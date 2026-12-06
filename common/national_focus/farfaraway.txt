@@ -479,7 +479,6 @@ focus_tree = {
 			has_country_flag = FFA_charming_is_ready_to_leave
 		}
 		prerequisite = { focus = FFA_voice_concerns_to_fairy_godmother }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			base = 50
 			modifier = {
@@ -513,7 +512,6 @@ focus_tree = {
 		relative_position_id = FFA_a_third_option
 		cost = 7.25
 		prerequisite = { focus = FFA_a_third_option }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
 		}
@@ -563,7 +561,6 @@ focus_tree = {
 		relative_position_id = FFA_start_fortifying_against_duloc
 		cost = 7.25
 		prerequisite = { focus = FFA_start_fortifying_against_duloc }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
 		}
@@ -580,7 +577,6 @@ focus_tree = {
 		relative_position_id = FFA_increase_funding_for_navy
 		cost = 7.25
 		prerequisite = { focus = FFA_increase_funding_for_navy }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
 		}
@@ -597,7 +593,6 @@ focus_tree = {
 		relative_position_id = FFA_a_third_option
 		cost = 7.25
 		prerequisite = { focus = FFA_a_third_option }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
 		}
@@ -614,7 +609,6 @@ focus_tree = {
 		relative_position_id = FFA_take_decisive_stance_against_fairy_godmother
 		cost = 7.25
 		prerequisite = { focus = FFA_take_decisive_stance_against_fairy_godmother }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 10
 		}
@@ -706,10 +700,8 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = { 
-			swap_ideas = {
-				remove_idea = middleage_tech
-				add_idea = pre-industrial_tech
-			}
+		custom_effect_tooltip = tech_advance
+		tech_advance = yes
 		}		
 	}
 
@@ -1048,10 +1040,8 @@ focus_tree = {
 			factor = 10
 		}
 		completion_reward = { 
-			swap_ideas = {
-				remove_idea = middleage_tech
-				add_idea = pre-industrial_tech
-			}
+		custom_effect_tooltip = tech_advance
+		tech_advance = yes
 		}
 	}
 
@@ -2118,7 +2108,6 @@ focus_tree = {
 		x = 9
 		y = 0
 		cost = 7.25
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 100
 		}
@@ -2138,7 +2127,6 @@ focus_tree = {
 		cost = 7.25
 		relative_position_id = FFA_a_third_option_rumpel_tree
 		prerequisite = { focus = FFA_a_third_option_rumpel_tree }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 100
 		}
@@ -2161,7 +2149,6 @@ focus_tree = {
 		cost = 7.25
 		relative_position_id = FFA_purge_the_opposition
 		prerequisite = { focus = FFA_purge_the_opposition }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 100
 		}
@@ -2216,7 +2203,6 @@ focus_tree = {
 		cost = 7.25
 		relative_position_id = FFA_purge_the_opposition
 		prerequisite = { focus = FFA_purge_the_opposition }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 100
 		}
@@ -2460,7 +2446,6 @@ focus_tree = {
 		cost = 7.25
 		relative_position_id = FFA_empower_the_witches
 		prerequisite = { focus = FFA_empower_the_witches }
-		available_if_capitulated = yes
 		ai_will_do = { 
 			factor = 100
 		}
@@ -3886,7 +3871,7 @@ focus_tree = {
 		icon = GFX_goal_generic_allies_build_infantry
 		x = 31
 		y = 0
-		cost = 7.25
+		cost = 4.25
 
 		available_if_capitulated = yes
 
@@ -3896,7 +3881,7 @@ focus_tree = {
 				cost_reduction = 0.5
 				uses = 2
 				category = land_doctrine
-}
+			}
 		}
 	}
 
@@ -3921,7 +3906,7 @@ focus_tree = {
 		completion_reward = {
 			add_tech_bonus = {
 				name = infantry_bonus
-				bonus = 1.0
+				bonus = 3.0
 				uses = 1
 				category = infantry_weapons
 			}

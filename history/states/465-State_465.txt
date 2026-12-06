@@ -25,7 +25,6 @@ state={
 	resources = {
 		steel = 20
 		aluminium = 18
-		tungsten = 10
 	}
 	state_category = city
 }

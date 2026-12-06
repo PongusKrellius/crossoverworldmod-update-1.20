@@ -2,7 +2,7 @@ state={
 	id=124
 	name="STATE_124"
 	resources = {
-		steel = 20
+		steel = 30
 		aluminium = 15
 	}
 	state_category = city
@@ -11,8 +11,8 @@ state={
 		add_core_of = ENC
 		buildings = {
 			infrastructure = 2
-			arms_factory = 4
-			industrial_complex = 4
+			arms_factory = 3
+			industrial_complex = 3
 			1335 = {
 				naval_base = 2
 			}
@@ -26,5 +26,5 @@ state={
 	}
 	manpower=850153
 	buildings_max_level_factor=1.000
-	resources = { wood = 10 }
+	resources = { wood = 27 }
 }

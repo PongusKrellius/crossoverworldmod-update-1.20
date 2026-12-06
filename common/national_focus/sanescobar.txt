@@ -1295,7 +1295,11 @@ focus_tree = {
 		} 
 
 		completion_reward = {
-			create_faction = santo_subito_pact
+			create_faction_from_template = {
+			template = faction_template_generic_dominance
+			name = santo_subito_pact
+			icon = GFX_faction_logo_generic_15
+			}
 		} 
 	} 
 
@@ -1344,7 +1348,11 @@ focus_tree = {
 			has_government = democratic
 		}
 		ai_will_do = { 
-			factor = 2
+			factor = 0
+			modifier = {
+				date > 1941.01.01
+				add = 1
+			}
 		} 
 
 		completion_reward = {

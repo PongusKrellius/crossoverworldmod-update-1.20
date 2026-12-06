@@ -105,12 +105,20 @@ if = {
 		improved_ship_torpedo_launcher = 1
 		basic_battery = 1
 		basic_light_battery = 1
-		basic_medium_battery = 1
+		 
 		basic_heavy_battery = 1
 		basic_depth_charges = 1
 		sonar = 1
 		basic_cruiser_armor_scheme = 1
 	}
+}
+recruit_character = GR2_placeholder
+
+set_popularities = {
+    democratic = 25
+    communism = 25
+    fascism = 25
+    monarchism = 25
 }
 
 set_research_slots = 5

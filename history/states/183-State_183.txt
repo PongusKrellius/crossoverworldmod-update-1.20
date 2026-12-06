@@ -7,12 +7,17 @@ state={
 		add_core_of = ENC
 		buildings = {
 			infrastructure = 2
+			arms_factory = 1
 		}
+	}
+	resources = {
+		chromium = 46
+		tungsten = 22
 	}
 	provinces={
 		13 65 438 798 1079 1609 2297 4124 4724 5452 6308 6313 6343 6350 6380 6384 6411 6420 6445 6452 
 	}
 	manpower=375820
 	buildings_max_level_factor=1.000
-	resources = { wood = 10 }
+	resources = { wood = 35 }
 }
