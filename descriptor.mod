@@ -38,5 +38,7 @@ replace_path="map/strategicregions"
 replace_path="map/supplyareas"
 replace_path="history/general"
 replace_path="tests"
-name="aaaaa"
+
+name="Crossover World Mod 1.20"
 supported_version="1.20.1.0"
+remote_file_id="3851839132"

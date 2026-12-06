@@ -1992,7 +1992,7 @@ if = {
 		}
 		bypass = {
 			WEI = {
-				has_government = monarchism
+				exists = yes
 			}
 		}
 		ai_will_do = { 
